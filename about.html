@@ -1,52 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Tec Santosh Kumar | Senior Embedded Firmware Engineer</title>
-    <meta name="description" content="Learn more about Tec Santosh Kumar - Senior Embedded Firmware Engineer with 4.10+ years experience in BLDC motor drivers, TFT touch GUIs, STM32, ESP32-C3, and automotive telematics.">
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header class="navbar scrolled" id="navbar">
-        <div class="container navbar-container">
-            <a href="index.html" class="nav-brand">
-                <img src="profile.png" alt="Tec Santosh Kumar" class="brand-avatar">
-                <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
-            </a>
-            <nav class="nav-links" id="navLinks">
-                <a href="index.html#home" class="nav-link">Home</a>
-                <a href="index.html#about" class="nav-link active">About</a>
-                <a href="index.html#firmware-ide" class="nav-link">Firmware IDE</a>
-                <a href="index.html#skills" class="nav-link">Skills</a>
-                <a href="index.html#projects" class="nav-link">Projects</a>
-                <a href="index.html#experience" class="nav-link">Experience</a>
-                <a href="index.html#contact" class="nav-link">Contact</a>
-            </nav>
-            <div class="nav-actions">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
-                <button class="mobile-toggle" id="mobileToggle"><i class="fa-solid fa-bars"></i></button>
-            </div>
-        </div>
-    </header>
+<html lang="en" data-theme="light">
 
-    <main style="padding-top: 120px;">
-        <section id="about">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Santosh Kumar</title>
+
+  <!-- Meta tags for SEO & Social Media -->
+  <meta name="description"
+    content="About Santosh Kumar, Senior Embedded Engineer.">
+  <meta name="keywords"
+    content="Santosh Kumar, JJM, Jal Jeevan Mission, water telemetry, VTS, AIS-140, STM32, Quectel, Secure Bootloader, FOTA, COTA, DFOTA, embedded Linux, face detection">
+  <meta name="author" content="Tec Santosh Kumar">
+  <meta name="theme-color" content="#0c3b4d">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="About | Santosh Kumar">
+  <meta property="og:description"
+    content="About Santosh Kumar, Senior Embedded Engineer.">
+  <meta property="og:image" content="proposal/portrait.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light"; } catch (e) {}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar Header -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="nav-brand">
+        <img src="proposal/portrait.png" alt="Tec Santosh Kumar" class="brand-avatar">
+        <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="jjm.html" class="nav-link">JJM Water</a>
+        <a href="vts.html" class="nav-link">VTS</a>
+        <a href="security.html" class="nav-link">Security</a>
+        <a href="face-detection.html" class="nav-link">Face Detection</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page">
+    <section id="about">
             <div class="container">
                 <div class="about-grid">
                     <div class="about-info">
                         <div class="section-tag">Engineering Profile</div>
-                        <h2 class="section-title">Senior Embedded Firmware <span>& IoT Engineer</span></h2>
+                        <h1 class="section-title">Senior Embedded Firmware <span>& IoT Engineer</span></h1>
                         <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">
-                            Experienced Senior Embedded Firmware Engineer with 4.10+ years of hands-on experience in designing and implementing high-efficiency single-phase & 3-phase BLDC motor drivers, smart home appliance controls, automotive telematics, and industrial IoT gateways.
+                            I design firmware for devices that work unattended in the field and report over 4G. My background covers pump monitoring, three vehicle tracking (VTS) programmes and remote monitoring of UPS units.
                         </p>
                         <p style="color: var(--text-muted); font-size: 0.98rem; margin-bottom: 28px;">
-                            What drives me: Solving complex hardware-software integration challenges, optimizing MCU performance, and implementing cutting-edge FOTA security protocols. I take pride in delivering end-to-end commercial solutions - from BLDC motor control to TFT touch GUIs and cloud connectivity.
+                            A JJM water scheme needs the same foundations: dependable sensing, data that survives network loss, and devices that can be updated securely without a site visit.
                         </p>
                         <div class="about-actions">
                             <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-arrow-left"></i> Back to Main Portfolio</a>
@@ -55,128 +92,178 @@
 
                     <div class="about-cards">
                         <div class="glass-card">
-                            <div class="card-icon"><i class="fa-solid fa-fan"></i></div>
-                            <h3 class="card-title">BLDC Motor Drivers</h3>
-                            <p class="card-text">Single-phase and 3-phase HV/LV BLDC motor platforms for exhaust fans, chimneys, and ventilation systems.</p>
+                            <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+                            <h3 class="card-title">JJM Water Telemetry</h3>
+                            <p class="card-text">Pump monitoring over 4G with Modbus RS-485, MQTT and flash storage, plus reservoir and ground water level sensing.</p>
                         </div>
                         <div class="glass-card">
-                            <div class="card-icon"><i class="fa-solid fa-desktop"></i></div>
-                            <h3 class="card-title">TFT Touch GUIs</h3>
-                            <p class="card-text">Interactive 1.28”, 3.5”, and 4.0” color TFT touch screen display modules (WT32-SC01) for smart geysers & chimneys.</p>
+                            <div class="card-icon"><i class="fa-solid fa-truck"></i></div>
+                            <h3 class="card-title">Vehicle Tracking (VTS)</h3>
+                            <p class="card-text">Tracking firmware for the Jio, TML and Accolade programmes, including AIS-140 devices, with GPS, IRNSS (NavIC), CAN and FDCAN.</p>
                         </div>
                         <div class="glass-card">
-                            <div class="card-icon"><i class="fa-solid fa-car-side"></i></div>
-                            <h3 class="card-title">Automotive AIS-140</h3>
-                            <p class="card-text">Commercial AIS-140 / AIS-123 compliant VTS controllers with NavIC (IRNSS) & CAN-FD.</p>
+                            <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h3 class="card-title">Secure Updates</h3>
+                            <p class="card-text">Secure bootloader with FOTA, COTA and DFOTA, using AES-128/256, WolfSSL and MbedTLS.</p>
                         </div>
                         <div class="glass-card">
-                            <div class="card-icon"><i class="fa-solid fa-battery-three-quarters"></i></div>
-                            <h3 class="card-title">Smart BMS & FOTA</h3>
-                            <p class="card-text">4S-16S Battery Management Systems (TI BQ76942/BQ76952) and secure AES-256 encrypted dual-bank FOTA bootloaders.</p>
+                            <div class="card-icon"><i class="fa-solid fa-camera"></i></div>
+                            <h3 class="card-title">Linux Face Detection</h3>
+                            <p class="card-text">On-device face detection on embedded Linux, for driver and pump-house monitoring.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    </main>
+  </main>
 
-    <!-- Executive Multi-Column Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col footer-brand-col">
-                    <a href="index.html" class="nav-brand" style="margin-bottom: 16px; display: inline-flex;">
-                        <img src="profile.png" alt="Tec Santosh Kumar" class="brand-avatar">
-                        <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
-                    </a>
-                    <p class="footer-bio">Senior Embedded Firmware Engineer with 4.10+ years of experience engineering BLDC motor drivers, TFT touch GUIs, automotive telematics, and Smart BMS.</p>
-                    <div class="footer-status-badge"><span class="pulse-dot"></span> Open for High-Impact Firmware Projects</div>
-                </div>
+  <!-- Executive Multi-Column Interactive Footer -->
+  <footer class="footer">
+    <div class="footer-glow-bar"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Bio -->
+        <div class="footer-col footer-brand-col">
+          <a href="index.html" class="nav-brand" style="margin-bottom: 14px; display: inline-flex;">
+            <img src="proposal/portrait.png" alt="Tec Santosh Kumar" class="brand-avatar">
+            <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
+          </a>
+          <p class="footer-bio">Senior Embedded Engineer with 5+ years of experience in water telemetry, vehicle tracking and secure firmware updates.</p>
 
-                <div class="footer-col">
-                    <h4 class="footer-heading">Quick Links</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
-                        <li><a href="index.html#about"><i class="fa-solid fa-chevron-right"></i> Profile</a></li>
-                        <li><a href="index.html#skills"><i class="fa-solid fa-chevron-right"></i> Tech Ecosystem</a></li>
-                        <li><a href="index.html#projects"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
-                        <li><a href="index.html#experience"><i class="fa-solid fa-chevron-right"></i> Experience</a></li>
-                        <li><a href="index.html#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
-                    </ul>
-                </div>
+          <div class="footer-tech-chips">
+            <span class="chip">STM32</span>
+            <span class="chip">AIS-140</span>
+            <span class="chip">FreeRTOS</span>
+            <span class="chip">FDCAN</span>
+            <span class="chip">Altium</span>
+          </div>
 
-                <div class="footer-col">
-                    <h4 class="footer-heading">Firmware Expertise</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html#skills"><i class="fa-solid fa-microchip"></i> STM32 & ESP32-C3 Firmware</a></li>
-                        <li><a href="index.html#projects"><i class="fa-solid fa-fan"></i> BLDC Motor Speed Drivers</a></li>
-                        <li><a href="index.html#projects"><i class="fa-solid fa-desktop"></i> WT32-SC01 TFT Touch GUIs</a></li>
-                        <li><a href="index.html#projects"><i class="fa-solid fa-car-side"></i> AIS-140 & CAN-FD Telematics</a></li>
-                        <li><a href="index.html#projects"><i class="fa-solid fa-battery-three-quarters"></i> Smart 4S-16S BMS Protection</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4 class="footer-heading">Direct Contact</h4>
-                    <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Janakpuri, Mayapuri, New Delhi, India</span></div>
-                    <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><a href="https://mail.google.com/mail/?view=cm&fs=1&to=tecsantoshkumar63@gmail.com" target="_blank">tecsantoshkumar63@gmail.com</a></div>
-                    <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+916306753746">+91 6306753746</a></div>
-
-                    <div class="footer-socials">
-                        <a href="https://github.com/tecsantoshkumar/" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/tecsantoshkumar" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://codepen.io/tecsantoshkumar" target="_blank" class="social-btn"><i class="fa-brands fa-codepen"></i></a>
-                        <a href="https://www.instagram.com/tecsantoshkumar/" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2026 <strong>Tec Santosh Kumar</strong>. All Rights Reserved. Engineered with Low-Power Precision ⚡</p>
-                <a href="#about" class="back-to-top" title="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
-            </div>
+          <div class="footer-status-badge">
+            <span class="pulse-dot"></span> Open to JJM and VTS projects
+          </div>
         </div>
-    </footer>
-    <!-- Floating AI Chatbot Launcher Trigger -->
-    <button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Assistant">
-        <i class="fa-solid fa-robot"></i>
-        <span class="chatbot-trigger-badge">AI</span>
-    </button>
 
-    <!-- AI Chatbot Window -->
-    <div class="chatbot-window" id="chatbotWindow">
-        <div class="chatbot-header">
-            <div class="chatbot-header-profile">
-                <div class="chatbot-header-avatar"><i class="fa-solid fa-robot"></i></div>
-                <div class="chatbot-header-info">
-                    <span class="chatbot-header-name">TecSantoshAI Assistant</span>
-                    <span class="chatbot-header-status"><span class="chatbot-status-dot"></span> Online</span>
-                </div>
-            </div>
-            <button class="chatbot-header-close" id="chatbotClose" title="Minimize Chatbot"><i class="fa-solid fa-minus"></i></button>
+        <!-- Col 2: Navigation -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="experience.html"><i class="fa-solid fa-chevron-right"></i> Experience</a></li>
+            <li><a href="skills.html"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
         </div>
-        <div class="chatbot-body" id="chatbotBody">
-            <div class="chat-msg bot">
-                <div class="chat-msg-avatar"><i class="fa-solid fa-robot"></i></div>
-                <div class="chat-msg-bubble-container">
-                    <div class="chat-msg-bubble">Hello! I am Tec Santosh Kumar's AI Firmware Assistant. 👋 Ask me anything about BLDC motor drivers, 4S-16S Smart BMS, TFT touch GUIs, or automotive AIS-140 telematics! 😊</div>
-                    <div class="chat-msg-meta">Just now</div>
-                </div>
-            </div>
+
+        <!-- Col 3: Expertise -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Firmware Expertise</h4>
+          <ul class="footer-links">
+            <li><a href="jjm.html"><i class="fa-solid fa-droplet"></i> JJM Water Telemetry</a></li>
+            <li><a href="vts.html"><i class="fa-solid fa-truck"></i> AIS-140 Vehicle Tracking</a></li>
+            <li><a href="security.html"><i class="fa-solid fa-shield-halved"></i> Secure Bootloader</a></li>
+            <li><a href="security.html"><i class="fa-solid fa-cloud-arrow-down"></i> FOTA, COTA and DFOTA</a></li>
+            <li><a href="face-detection.html"><i class="fa-solid fa-camera"></i> Linux Face Detection</a></li>
+          </ul>
         </div>
-        <div class="chatbot-options" id="chatbotOptions">
-            <button class="chatbot-option-btn" data-question="What BLDC motor drivers has Santosh developed?">🌀 BLDC Motor Control</button>
-            <button class="chatbot-option-btn" data-question="Tell me about 4S-16S Smart BMS">🔋 Smart 4S-16S BMS</button>
-            <button class="chatbot-option-btn" data-question="What are the details of AIS-140 telematics?">🚗 AIS-140 Telematics</button>
-            <button class="chatbot-option-btn" data-question="Which TFT touch displays were created?">🖥️ TFT Touch GUIs</button>
-            <button class="chatbot-option-btn" data-question="How can I contact Santosh?">📞 Contact Info</button>
+
+        <!-- Col 4: Direct Contact & Inquiry -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Sector+141,+Noida,+Uttar+Pradesh+201304" target="_blank" rel="noopener">Sector 141, Noida, Uttar Pradesh 201304</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tecsantoshkumar63@gmail.com"
+              target="_blank">tecsantoshkumar63@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+916306753746">+91 6306753746</a>
+          </div>
+
+          <div class="footer-socials">
+            <a href="https://github.com/tecsantoshkumar/" target="_blank" class="social-btn" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/tecsantoshkumar" target="_blank" class="social-btn"
+              aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://codepen.io/tecsantoshkumar" target="_blank" class="social-btn" aria-label="CodePen"><i
+                class="fa-brands fa-codepen"></i></a>
+            <a href="https://www.instagram.com/tecsantoshkumar/" target="_blank" class="social-btn"
+              aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/" target="_blank" class="social-btn" aria-label="Twitter"><i
+                class="fa-brands fa-x-twitter"></i></a>
+          </div>
         </div>
-        <div class="chatbot-footer">
-            <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Ask about BLDC drivers, BMS, STM32, ESP32..." autocomplete="off">
-            <button class="chatbot-send-btn" id="chatbotSend" title="Send Message"><i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <strong>Tec Santosh Kumar</strong>. All Rights Reserved. </p>
+        <a href="#top" class="back-to-top" aria-label="Back to top" title="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating AI Chatbot Launcher Trigger -->
+  <button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Assistant">
+    <i class="fa-solid fa-robot"></i>
+    <span class="chatbot-trigger-badge">AI</span>
+  </button>
+
+  <!-- AI Chatbot Window -->
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-header-profile">
+        <div class="chatbot-header-avatar">
+          <i class="fa-solid fa-robot"></i>
         </div>
+        <div class="chatbot-header-info">
+          <span class="chatbot-header-name">TecSantoshAI Assistant</span>
+          <span class="chatbot-header-status">
+            <span class="chatbot-status-dot"></span> Online
+          </span>
+        </div>
+      </div>
+      <button class="chatbot-header-close" id="chatbotClose" title="Minimize Chatbot">
+        <i class="fa-solid fa-minus"></i>
+      </button>
     </div>
 
-    <script src="script.js"></script>
+    <div class="chatbot-body" id="chatbotBody">
+      <div class="chat-msg bot">
+        <div class="chat-msg-avatar">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+        <div class="chat-msg-bubble-container">
+          <div class="chat-msg-bubble">Hello! Ask me about Santosh's work on JJM water telemetry, vehicle tracking, secure updates or Linux face detection.</div>
+          <div class="chat-msg-meta">Just now</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chatbot-options" id="chatbotOptions">
+      <button class="chatbot-option-btn" data-question="Tell me about JJM water telemetry">JJM Water</button>
+      <button class="chatbot-option-btn" data-question="Tell me about VTS">Vehicle Tracking</button>
+      <button class="chatbot-option-btn" data-question="How are secure FOTA, COTA and DFOTA done?">Secure Updates</button>
+      <button class="chatbot-option-btn" data-question="Tell me about Linux face detection">Face Detection</button>
+      <button class="chatbot-option-btn" data-question="How can I contact Santosh?">Contact Info</button>
+    </div>
+
+    <div class="chatbot-footer">
+      <input type="text" class="chatbot-input" id="chatbotInput"
+        placeholder="Ask about JJM, VTS, FOTA..." autocomplete="off">
+      <button class="chatbot-send-btn" id="chatbotSend" title="Send Message">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
 </body>
+
 </html>

@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   // 0. Dark & Light Theme Switcher
   const themeToggle = document.getElementById('themeToggle');
-  const savedTheme = localStorage.getItem('theme') || 'dark';
+  const savedTheme = localStorage.getItem('theme') || 'light';
 
   if (savedTheme === 'light') {
     document.documentElement.setAttribute('data-theme', 'light');
@@ -57,45 +57,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Navbar Background Scroll Effect & Active Scroll Spy
+  // 2. Navbar Background Scroll Effect
   const navbar = document.getElementById('navbar');
-  const sections = document.querySelectorAll('section[id]');
-
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 40) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
-    }
-
-    // Scroll spy
-    const scrollY = window.pageYOffset;
-    sections.forEach(current => {
-      const sectionHeight = current.offsetHeight;
-      const sectionTop = current.offsetTop - 100;
-      const sectionId = current.getAttribute('id');
-      const navLink = document.querySelector(`.nav-links a[href*=${sectionId}]`);
-
-      if (navLink) {
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-          navLink.classList.add('active');
-        } else {
-          navLink.classList.remove('active');
-        }
-      }
-    });
-  });
+  const updateNavbar = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', updateNavbar);
+  updateNavbar();
 
   // 3. Hero Dynamic Typing Text Effect
   const typingElement = document.getElementById('typingText');
   if (typingElement) {
     const phrases = [
-      "Senior Embedded Firmware Engineer",
-      "BLDC Motor Driver & Smart Appliance Developer",
-      "Firmware & Secure FOTA Specialist",
-      "TFT Touch Interface & ESP32-C3 Architect",
-      "Automotive AIS-140 & VTS Telematics Engineer",
-      "4S-16S Smart Battery Management System (BMS)"
+      "Senior Embedded Engineer",
+      "JJM Water Supply Telemetry",
+      "AIS-140 Vehicle Tracking Systems",
+      "Secure Bootloader and FOTA",
+      "Secure COTA and DFOTA",
+      "Linux Face Detection"
     ];
     let phraseIndex = 0;
     let charIndex = 0;
@@ -130,157 +107,6 @@ document.addEventListener('DOMContentLoaded', () => {
     typeEffect();
   }
 
-  // 4. Interactive Firmware Terminal Snippet Tabs & Copy
-  const snippets = {
-    bldc_appliance: `// High-Efficiency BLDC Motor Driver & Smart Appliance Control (ESP32-C3 / ESP-IDF)
-#include "esp_system.h"
-#include "driver/mcpwm.h"
-#include "driver/i2c.h"
-#include "wt32_sc01_tft.h"
-
-typedef struct {
-    uint16_t bldc_rpm_target;
-    uint16_t bldc_rpm_current;
-    float    heater_temp_celsius;
-    bool     chimney_boost_mode;
-} Smart_Appliance_State_t;
-
-Smart_Appliance_State_t g_chimney_state;
-
-void BLDC_Motor_Speed_Control(uint16_t target_rpm) {
-    float duty_cycle = (float)target_rpm / MAX_BLDC_RPM * 100.0f;
-    mcpwm_set_duty(MCPWM_UNIT_0, MCPWM_TIMER_0, MCPWM_OPR_A, duty_cycle);
-    mcpwm_set_duty_type(MCPWM_UNIT_0, MCPWM_TIMER_0, MCPWM_OPR_A, MCPWM_DUTY_MODE_0);
-}
-
-void I2C_TempSensor_ReadTask(void *pvParameters) {
-    while(1) {
-        g_chimney_state.heater_temp_celsius = Read_I2C_Temperature_SNS();
-        TFT_Display_Update_Temperature(g_chimney_state.heater_temp_celsius);
-        vTaskDelay(pdMS_TO_TICKS(500));
-    }
-}`,
-
-    can_fota: `// STM32H5 Secure FOTA & AIS-140 Protocol Handler
-#include "stm32h5xx_hal.h"
-#include "cmsis_os2.h"
-#include "mbedtls/aes.h"
-
-void System_Init(void) {
-    HAL_Init();
-    SystemClock_Config();
-    MX_FDCAN1_Init();
-    MX_FLASH_SPI_Init();
-    
-    // Initialize FreeRTOS FOTA Task
-    const osThreadAttr_t fotaTask_attr = {
-        .name = "FotaTask",
-        .priority = osPriorityHigh,
-        .stack_size = 2048 * 4
-    };
-    osThreadNew(FOTA_ProcessTask, NULL, &fotaTask_attr);
-}
-
-void FOTA_ProcessTask(void *argument) {
-    AES_256_Key_Decrypt(&enc_firmware_header);
-    if(Verify_SHA256_Checksum(SPI_FLASH_ADDR) == SUCCESS) {
-        Jump_To_Bootloader_Bank2();
-    }
-}`,
-
-    bms_bal: `// 4S-16S BMS Battery Cell Balancing & Fuel Gauge Driver
-#include "bq76952_driver.h"
-#include "stm32f0xx_hal_i2c.h"
-
-typedef struct {
-    uint16_t cell_voltages[32];
-    int16_t  pack_current_mA;
-    uint8_t  state_of_charge_pct;
-    float    pack_temperature_C;
-} BMS_Metrics_t;
-
-BMS_Metrics_t g_bms_status;
-
-void BMS_CellBalance_Update(void) {
-    uint16_t min_cell = 4200, max_cell = 0;
-    for(int i = 0; i < 32; i++) {
-        g_bms_status.cell_voltages[i] = BQ76952_ReadCellVoltage(i);
-        if(g_bms_status.cell_voltages[i] > max_cell) max_cell = g_bms_status.cell_voltages[i];
-        if(g_bms_status.cell_voltages[i] < min_cell) min_cell = g_bms_status.cell_voltages[i];
-    }
-    
-    if((max_cell - min_cell) > BALANCE_DELTA_THRESHOLD_MV) {
-        BQ76952_EnableCellBalancing(max_cell_index);
-    }
-}`,
-
-    mqtt_iot: `// Quectel EC200U 4G LTE MQTT & Telemetry Gateway
-#include "quectel_at_driver.h"
-
-int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
-    char cmd[512];
-    snprintf(cmd, sizeof(cmd), "AT+QMTPUBEX=0,0,0,0,\\"%s\\",%d", topic, (int)strlen(json_payload));
-    
-    if (AT_SendCommand(cmd, "OK", 2000) == AT_SUCCESS) {
-        AT_SendRawData((uint8_t*)json_payload, strlen(json_payload));
-        return 0; // Success
-    }
-    return -1; // Retry over LTE
-}`
-  };
-
-  const codeContainer = document.getElementById('terminalCode');
-  const terminalTabs = document.querySelectorAll('.terminal-tab');
-  const copyBtn = document.getElementById('copyCodeBtn');
-
-  if (codeContainer && terminalTabs.length > 0) {
-    terminalTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        terminalTabs.forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        const key = tab.getAttribute('data-snippet');
-        if (snippets[key]) {
-          codeContainer.textContent = snippets[key];
-        }
-      });
-    });
-  }
-
-  if (copyBtn && codeContainer) {
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(codeContainer.textContent).then(() => {
-        const originalText = copyBtn.innerHTML;
-        copyBtn.innerHTML = '<i class="fa-solid fa-check"></i> Copied!';
-        setTimeout(() => {
-          copyBtn.innerHTML = originalText;
-        }, 2000);
-      });
-    });
-  }
-
-  // 5. Skills Category Filter
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const skillCards = document.querySelectorAll('.skill-card');
-
-  if (filterBtns.length > 0) {
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.getAttribute('data-filter');
-
-        skillCards.forEach(card => {
-          if (filter === 'all' || card.getAttribute('data-category') === filter) {
-            card.style.display = 'block';
-            card.style.animation = 'fadeIn 0.4s ease';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-  }
-
   // 6. Project Modal Logic
   const modalOverlay = document.getElementById('projectModal');
   const modalClose = document.getElementById('modalClose');
@@ -293,7 +119,7 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
       content: `<p><strong>Overview:</strong> Lead firmware design and validation engineer for high-efficiency single-phase and 3-phase HV/LV BLDC motor platforms powering smart exhaust fans, chimneys, and ventilation systems.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>Microcontrollers: ESP32-C3, HT8/32, TI, Holtek, Microchip</li>
         <li>Motor Control: Single-phase & 3-phase High Voltage (HV) and Low Voltage (LV) BLDC motor platforms</li>
         <li>Smart Controls: Integrated Real-Time Clock (RTC), I²C Temperature Sensors, and PWM Heater Control modules</li>
@@ -306,7 +132,7 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
       content: `<p><strong>Overview:</strong> Designed and implemented interactive color TFT touch display interfaces (1.28”, 3.5”, 4.0”) and Wi-Fi/BLE IoT control frameworks for smart home appliances.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>Hardware Framework: WT32-SC01 touch display hardware with ESP-IDF framework</li>
         <li>GUI Displays: 1.28-inch circular TFTs, 3.5-inch, and 4.0-inch capacitive touch panels</li>
         <li>Connectivity: Wi-Fi app remote control, BLE provisioning, MQTTS cloud telemetry, and IR remote control</li>
@@ -318,10 +144,10 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
       content: `<p><strong>Overview:</strong> Designed and deployed commercial AIS-140 compliant vehicle tracking hardware and telematics fleet units.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>Microcontrollers: STM32F091, STM32H5 Series (ARM Cortex-M33 with TrustZone)</li>
         <li>Cellular & Location: Quectel EC200U-CN 4G LTE Modem, IRNSS (NavIC) + GPS</li>
-        <li>Protocols: AIS-140 / AIS-123 standard protocols, FDCAN, Modbus RTU, MQTT, LwM2M</li>
+        <li>Protocols: AIS-140, FDCAN, Modbus RTU, MQTT, LwM2M</li>
         <li>Security & Encryption: AES-128 / AES-256 CBC & ECB, Secure Bootloader with Cryptographic verification</li>
         <li>FOTA Engine: Dual-bank SPI Flash Over-The-Air firmware update mechanism</li>
       </ul>`
@@ -331,7 +157,7 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
       content: `<p><strong>Overview:</strong> High-precision lithium-ion battery management unit for electric vehicles and energy storage systems.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>Microcontrollers & AFE: STM32F091 paired with TI BQ76942 / BQ76952 Analog Front End</li>
         <li>Features: Active & Passive Cell Balancing, Coulomb Counting, SOC/SOH Estimation, Over-current & Thermal Protection</li>
         <li>Interfaces: Bluetooth Low Energy (BLE) mobile dashboard, CAN Bus, I2C, SPI Flash data logging</li>
@@ -343,7 +169,7 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
       content: `<p><strong>Overview:</strong> Heavy-duty industrial IoT gateway for real-time telemetry, remote monitoring, and automated pump actuation.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>MCU & Connectivity: STM32G474 + Quectel EC200U-CN 4G Modem + BLE</li>
         <li>Industrial Protocols: Modbus RTU (RS-485), MQTT, HTTP REST APIs</li>
         <li>Storage: High-reliability Internal Flash log buffer & External SPI Flash</li>
@@ -355,7 +181,7 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
       content: `<p><strong>Overview:</strong> Automotive safety system designed to prevent driver fatigue and broadcast audio/voice safety alerts.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>Core Architecture: STM32F091 + Quectel 4G LTE Gateway</li>
         <li>Audio & Voice: USART audio DAC voice synthesizer for real-time audible driver warnings</li>
         <li>Interfacing: RS-485 vehicle sensors, SPI Flash voice prompts library</li>
@@ -363,10 +189,10 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
     },
     'ups': {
       title: 'Remote UPS Telemetry & Monitoring System',
-      content: `<p><strong>Overview:</strong> Scalable remote monitoring architecture for industrial UPS power systems, deployed across 1,000+ commercial units.</p>
+      content: `<p><strong>Overview:</strong> Scalable remote monitoring architecture for industrial UPS power systems, designed to support over 1,000 units.</p>
       <br>
       <p><strong>Key Highlights:</strong></p>
-      <ul style="list-style: square; padding-left: 20px; color: #94a3b8; margin-top: 8px;">
+      <ul style="list-style: square; padding-left: 20px; margin-top: 8px;">
         <li>Platform: ESP32 with ESP-IDF framework</li>
         <li>Controllers supported: STM8, STM32, dsPIC30F3011</li>
         <li>Telemetry: Real-time AC voltage, current, battery SOC telemetry over Wi-Fi/MQTT</li>
@@ -498,6 +324,18 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
   function generateAIResponse(userQuery) {
     const query = userQuery.toLowerCase();
 
+    if (/jjm|jal|water|pump|reservoir|level|chlorine/.test(query)) {
+      return "<strong>JJM water telemetry:</strong> Santosh built a Pump Monitoring System on STM32 with a Quectel 4G modem, using Modbus RS-485, MQTT, HTTP, BLE and flash storage. The proposed JJM design adds flow, pressure, level and chlorine reporting. See the <a href='jjm.html'>JJM section</a>.";
+    }
+
+    if (/fota|cota|boot|secur|update|encrypt/.test(query)) {
+      return "<strong>Secure updates:</strong> FOTA sends complete firmware, DFOTA sends only the difference between two versions, and COTA changes settings. A secure bootloader checks firmware before it runs. See the <a href='security.html'>Security section</a>.";
+    }
+
+    if (/\bface\b|linux|camera|driver monitor/.test(query)) {
+      return "<strong>Linux face detection:</strong> Detection runs on the device, so only an event needs to be sent over 4G. Proposed uses are pump-house presence and driver monitoring. See the <a href='face-detection.html'>Face Detection section</a>.";
+    }
+
     if (query.includes('bldc') || query.includes('motor') || query.includes('fan') || query.includes('chimney')) {
       return "🌀 <strong>BLDC Motor Drivers:</strong> Santosh has led firmware design & validation for single-phase and 3-phase HV/LV BLDC motor drivers powering exhaust fans and smart chimney modules. Built on <strong>ESP32-C3 & ESP-IDF</strong> with RTC, I²C temperature sensors, and PWM heater speed control!";
     }
@@ -515,18 +353,18 @@ int MQTT_PublishTelemetry(const char* topic, const char* json_payload) {
     }
 
     if (query.includes('contact') || query.includes('email') || query.includes('phone') || query.includes('reach') || query.includes('hire')) {
-      return "📞 <strong>Contact Santosh Kumar:</strong><br>• <strong>Email:</strong> <a href='https://mail.google.com/mail/?view=cm&fs=1&to=tecsantoshkumar63@gmail.com' target='_blank' style='color: var(--accent-cyan)'>tecsantoshkumar63@gmail.com</a><br>• <strong>Phone:</strong> <a href='tel:+916306753746' style='color: var(--accent-cyan)'>+91 6306753746</a><br>• <strong>Location:</strong> Janakpuri, Mayapuri, New Delhi, India";
+      return "📞 <strong>Contact Santosh Kumar:</strong><br>• <strong>Email:</strong> <a href='https://mail.google.com/mail/?view=cm&fs=1&to=tecsantoshkumar63@gmail.com' target='_blank' style='color: var(--accent-cyan)'>tecsantoshkumar63@gmail.com</a><br>• <strong>Phone:</strong> <a href='tel:+916306753746' style='color: var(--accent-cyan)'>+91 6306753746</a><br>• <strong>Location:</strong> <a href='https://www.google.com/maps/search/?api=1&amp;query=Sector+141,+Noida,+Uttar+Pradesh+201304' target='_blank' rel='noopener'>Sector 141, Noida, Uttar Pradesh 201304</a>";
     }
 
     if (query.includes('skill') || query.includes('mcu') || query.includes('stm32') || query.includes('esp32') || query.includes('rtos') || query.includes('tool')) {
-      return "🛠️ <strong>Technical Expertise:</strong> 4.10+ Years in Embedded Firmware! Core MCUs include <strong>STM32, ESP32-C3, HT8/32, TI, CH32, dsPIC30F</strong>. Proficient in Embedded C, C++, FreeRTOS, FDCAN, Modbus RS-485, MQTT, AES-256, and Altium Designer.";
+      return "🛠️ <strong>Technical Expertise:</strong> 5+ years in embedded firmware. Core MCUs include <strong>STM32, ESP32-C3, HT8/32, TI, CH32, dsPIC30F</strong>. Proficient in Embedded C, C++, FreeRTOS, FDCAN, Modbus RS-485, MQTT, AES-256, and Altium Designer.";
     }
 
     if (query.includes('experience') || query.includes('year') || query.includes('background')) {
-      return "💼 <strong>Experience Overview:</strong> Santosh has <strong>4.10+ years of total experience</strong> as a Senior Embedded Firmware Engineer in New Delhi, specializing in smart home IoT appliances, automotive telematics, BMS, and secure FOTA cloud gateways.";
+      return "💼 <strong>Experience Overview:</strong> Santosh has <strong>5+ years of experience</strong> as a Senior Embedded Firmware Engineer in New Delhi, covering water pump monitoring, vehicle tracking, secure firmware updates and connected appliances.";
     }
 
-    return "🤖 Thank you for your question! Santosh is specialized in <strong>BLDC motor drivers</strong>, <strong>4S-16S Smart BMS</strong>, <strong>AIS-140 Telematics</strong>, and <strong>TFT Touch Displays</strong>. You can click any suggestion chip above or leave a direct message in the contact form!";
+    return "Santosh works on <strong>JJM water telemetry</strong>, <strong>vehicle tracking</strong>, <strong>secure firmware updates</strong> and <strong>Linux face detection</strong>. Choose a suggestion or send a message through the contact form.";
   }
 
   function handleSend() {

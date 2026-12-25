@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tec Santosh Kumar | Senior Embedded Firmware Engineer</title>
+  <title>Santosh Kumar | JJM Water Telemetry and Vehicle Tracking</title>
 
   <!-- Meta tags for SEO & Social Media -->
   <meta name="description"
-    content="Tec Santosh Kumar - Senior Embedded Firmware Engineer with 4.10+ years experience in BLDC motor drivers, TFT touch GUIs, STM32, ESP32, Automotive AIS-140 VTS, Smart BMS, and Secure FOTA.">
+    content="Santosh Kumar, Senior Embedded Engineer: JJM water supply telemetry, AIS-140 vehicle tracking, secure bootloader, FOTA, COTA, DFOTA and Linux face detection.">
   <meta name="keywords"
-    content="Tec Santosh Kumar, Santosh Kumar, Embedded Engineer, BLDC Motor Driver, Firmware Developer, Automotive AIS-140, STM32, ESP32-C3, WT32-SC01, VTS Devices, BMS, Secure Bootloader, FOTA, C/C++ Developer">
+    content="Santosh Kumar, JJM, Jal Jeevan Mission, water telemetry, VTS, AIS-140, STM32, Quectel, Secure Bootloader, FOTA, COTA, DFOTA, embedded Linux, face detection">
   <meta name="author" content="Tec Santosh Kumar">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#0c3b4d">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Tec Santosh Kumar | Senior Embedded Firmware Engineer">
+  <meta property="og:title" content="Santosh Kumar | JJM Water Telemetry and Vehicle Tracking">
   <meta property="og:description"
-    content="Firmware Developer & IoT Specialist in BLDC Motor Drivers, TFT Touch GUIs, STM32, ESP32, Automotive AIS-140 VTS, BMS, and Secure FOTA.">
-  <meta property="og:image" content="profile.png">
+    content="Secure 4G telemetry for rural water supply and vehicle tracking.">
+  <meta property="og:image" content="proposal/portrait.png">
   <meta property="og:type" content="website">
 
   <!-- Favicon -->
@@ -35,6 +35,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Custom Stylesheet -->
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light"; } catch (e) {}</script>
   <link rel="stylesheet" href="style.css">
 
   <!-- Structured Data (JSON-LD) -->
@@ -50,7 +51,7 @@
         "https://github.com/tecsantoshkumar",
         "https://codepen.io/tecsantoshkumar"
       ],
-      "knowsAbout": ["Embedded C", "C++", "BLDC Motor Control", "ESP32-C3", "WT32-SC01", "STM32", "FreeRTOS", "AIS-140", "Battery Management Systems", "FOTA", "MQTT", "CAN Bus"]
+      "knowsAbout": ["Water supply telemetry", "Vehicle tracking", "AIS-140", "STM32", "RTOS", "Secure Bootloader", "FOTA", "COTA", "DFOTA", "Embedded Linux", "Modbus", "MQTT"]
     }
     </script>
 </head>
@@ -60,18 +61,20 @@
   <header class="navbar" id="navbar">
     <div class="container navbar-container">
       <a href="index.html" class="nav-brand">
-        <img src="profile.png" alt="Tec Santosh Kumar" class="brand-avatar">
+        <img src="proposal/portrait.png" alt="Tec Santosh Kumar" class="brand-avatar">
         <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#firmware-ide" class="nav-link">Firmware IDE</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="jjm.html" class="nav-link">JJM Water</a>
+        <a href="vts.html" class="nav-link">VTS</a>
+        <a href="security.html" class="nav-link">Security</a>
+        <a href="face-detection.html" class="nav-link">Face Detection</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="nav-actions">
@@ -87,843 +90,87 @@
 
   <!-- Main Content -->
   <main>
-    <!-- Hero Section -->
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="hero-badge">
-            <span class="pulse-dot"></span> Senior Embedded Firmware & IoT Specialist
-          </div>
-
-          <h1 class="hero-title">
-            Engineering Smart <br>
-            <span class="name-highlight">IoT Appliances & Firmware</span>
-          </h1>
-
+          <div class="hero-badge">Jal Jeevan Mission (JJM) and Vehicle Tracking (VTS)</div>
+          <h1 class="hero-title">Secure 4G telemetry for <span class="name-highlight">rural water supply and vehicle tracking</span></h1>
           <div class="hero-subtitle-wrapper">
-            <i class="fa-solid fa-terminal" style="color: var(--accent-cyan);"></i>
-            <span id="typingText">Senior Embedded Firmware Engineer</span>
-            <span class="typing-cursor"></span>
+            <span id="typingText">Senior Embedded Engineer</span><span class="typing-cursor"></span>
           </div>
-
-          <p class="hero-description">
-            Senior Embedded Firmware Engineer with <strong>4.10+ years of experience</strong> engineering BLDC motor
-            drivers, TFT touch display GUIs, automotive AIS-140 telematics, Smart BMS, and secure FOTA cloud gateways.
-          </p>
-
+          <p class="hero-description">I am <strong>Santosh Kumar</strong>, an embedded engineer with <strong>5+ years of experience</strong>. I design firmware for devices that work unattended in the field, report over 4G and can be updated securely without a site visit.</p>
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">
-              <i class="fa-solid fa-microchip"></i> Explore Projects
-            </a>
-            <a href="#contact" class="btn btn-outline">
-              <i class="fa-solid fa-paper-plane"></i> Contact Me
-            </a>
-          </div>
-
-          <div class="hero-stats">
-            <div class="stat-item">
-              <span class="stat-number">4.10+</span>
-              <span class="stat-label">Years Experience</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number">15+</span>
-              <span class="stat-label">MCU Architectures</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number">1,000+</span>
-              <span class="stat-label">Deployed Devices</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number">100%</span>
-              <span class="stat-label">Quality Validated</span>
-            </div>
+            <a href="proposal/Santosh_Kumar_JJM_VTS_Capability_Profile.pdf" class="btn btn-primary" download><i class="fa-solid fa-file-arrow-down"></i> Download profile (PDF)</a>
+            <a href="contact.html" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Contact me</a>
           </div>
         </div>
+        <div class="hero-visual"><img src="proposal/portrait.png" alt="Santosh Kumar" class="hero-portrait"></div>
+      </div>
+    </section>
 
-        <div class="hero-visual">
-          <div class="avatar-wrapper">
-            <div class="avatar-ring"></div>
-            <img src="profile.png" alt="Santosh Kumar - Senior Embedded Firmware Engineer" class="avatar-img">
-
-            <!-- Floating Tech Badges (Positioned Safely Outside Avatar) -->
-            <div class="tech-floating-badge b-1">
-              <i class="fa-solid fa-fan" style="color: var(--accent-cyan);"></i>
-              <span>BLDC Motor Driver</span>
-            </div>
-            <div class="tech-floating-badge b-2">
-              <i class="fa-solid fa-microchip" style="color: #4facfe;"></i>
-              <span>STM32 & ESP32-C3</span>
-            </div>
-            <div class="tech-floating-badge b-3">
-              <i class="fa-solid fa-battery-three-quarters" style="color: #ff9100;"></i>
-              <span>Smart 4S-16S BMS</span>
-            </div>
-            <div class="tech-floating-badge b-4">
-              <i class="fa-solid fa-desktop" style="color: #ff3366;"></i>
-              <span>TFT Touch GUIs</span>
-            </div>
-          </div>
+    <section id="explore" class="alt">
+      <div class="container">
+        <h2 class="section-title">Explore the profile</h2>
+        <div class="page-cards">
+          <a class="page-card" href="jjm.html">
+            <i class="fa-solid fa-droplet"></i>
+            <h3>JJM Water</h3>
+            <p>Pump monitoring work, the proposed scheme design and what each site reports.</p>
+          </a>
+          <a class="page-card" href="vts.html">
+            <i class="fa-solid fa-truck"></i>
+            <h3>VTS</h3>
+            <p>Jio, TML and Accolade tracking firmware, and tanker tracking for JJM.</p>
+          </a>
+          <a class="page-card" href="security.html">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Security</h3>
+            <p>Secure bootloader, with FOTA, DFOTA and COTA compared.</p>
+          </a>
+          <a class="page-card" href="face-detection.html">
+            <i class="fa-solid fa-camera"></i>
+            <h3>Face Detection</h3>
+            <p>On-device detection for pump houses and vehicles.</p>
+          </a>
+          <a class="page-card" href="skills.html">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>Skills</h3>
+            <p>Controllers, protocols, security, sensors and tools.</p>
+          </a>
+          <a class="page-card" href="projects.html">
+            <i class="fa-solid fa-diagram-project"></i>
+            <h3>Projects</h3>
+            <p>Motor control, displays, tracking, battery, pump and UPS projects.</p>
+          </a>
+          <a class="page-card" href="experience.html">
+            <i class="fa-solid fa-briefcase"></i>
+            <h3>Experience</h3>
+            <p>Employment, education and proposed work stages.</p>
+          </a>
+          <a class="page-card" href="contact.html">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Contact</h3>
+            <p>Phone, email and message form.</p>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Firmware Terminal / IDE Snippet -->
-    <section class="terminal-section" id="firmware-ide">
-      <div class="container">
-        <div class="section-tag">Interactive Firmware Code</div>
-        <h2 class="section-title">Live <span>Firmware Architecture</span></h2>
-        <p class="section-subtitle">Inspect production C firmware snippets for smart appliance BLDC motor drivers, TFT
-          touch displays, automotive telematics, and 4G gateways.</p>
-
-        <div class="terminal-window">
-          <div class="terminal-header">
-            <div class="terminal-dots">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <div class="terminal-title">bldc_appliance_driver.c — ESP-IDF / VS Code</div>
-            <div class="terminal-tabs">
-              <button class="terminal-tab active" data-snippet="bldc_appliance">BLDC & Smart Appliance</button>
-              <button class="terminal-tab" data-snippet="can_fota">CAN-FD & FOTA</button>
-              <button class="terminal-tab" data-snippet="bms_bal">BMS Cell Balancer</button>
-              <button class="terminal-tab" data-snippet="mqtt_iot">4G LTE MQTT Driver</button>
-              <button class="btn btn-outline btn-sm" id="copyCodeBtn" style="padding: 4px 10px; font-size: 0.75rem;">
-                <i class="fa-regular fa-copy"></i> Copy
-              </button>
-            </div>
-          </div>
-
-          <div class="terminal-body">
-            <pre id="terminalCode">// High-Efficiency BLDC Motor Driver & Smart Appliance Control (ESP32-C3 / ESP-IDF)
-#include "esp_system.h"
-#include "driver/mcpwm.h"
-#include "driver/i2c.h"
-#include "wt32_sc01_tft.h"
-
-typedef struct {
-    uint16_t bldc_rpm_target;
-    uint16_t bldc_rpm_current;
-    float    heater_temp_celsius;
-    bool     chimney_boost_mode;
-} Smart_Appliance_State_t;
-
-Smart_Appliance_State_t g_chimney_state;
-
-void BLDC_Motor_Speed_Control(uint16_t target_rpm) {
-    float duty_cycle = (float)target_rpm / MAX_BLDC_RPM * 100.0f;
-    mcpwm_set_duty(MCPWM_UNIT_0, MCPWM_TIMER_0, MCPWM_OPR_A, duty_cycle);
-    mcpwm_set_duty_type(MCPWM_UNIT_0, MCPWM_TIMER_0, MCPWM_OPR_A, MCPWM_DUTY_MODE_0);
-}
-
-void I2C_TempSensor_ReadTask(void *pvParameters) {
-    while(1) {
-        g_chimney_state.heater_temp_celsius = Read_I2C_Temperature_SNS();
-        TFT_Display_Update_Temperature(g_chimney_state.heater_temp_celsius);
-        vTaskDelay(pdMS_TO_TICKS(500));
-    }
-}</pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Me Section -->
-    <section id="about">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-info">
-            <div class="section-tag">Engineering Profile</div>
-            <h2 class="section-title">Senior Embedded Firmware <span>& IoT Engineer</span></h2>
-            <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">
-              Experienced Senior Embedded Firmware Engineer specializing in developing high-efficiency single-phase &
-              3-phase BLDC motor drivers, smart home appliance controls, automotive telematics, and industrial IoT
-              gateways.
-            </p>
-            <p style="color: var(--text-muted); font-size: 0.98rem; margin-bottom: 28px;">
-              Specialized in low-power MCU programming (ESP32-C3, STM32H5/G4/F0, HT8/32, TI, Microchip), color TFT touch
-              GUIs (WT32-SC01), BLDC motor speed control, RTC/I2C sensor integration, AIS-140/AIS-123 automotive
-              standards, Smart BMS (4S-16S), and secure FOTA cloud connectivity.
-            </p>
-          </div>
-
-          <div class="about-cards">
-            <div class="glass-card">
-              <div class="card-icon"><i class="fa-solid fa-fan"></i></div>
-              <h3 class="card-title">BLDC Motor Drivers</h3>
-              <p class="card-text">Single-phase and 3-phase HV/LV BLDC motor platforms for exhaust fans, chimneys, and
-                ventilation systems.</p>
-            </div>
-
-            <div class="glass-card">
-              <div class="card-icon"><i class="fa-solid fa-desktop"></i></div>
-              <h3 class="card-title">TFT Touch GUIs</h3>
-              <p class="card-text">Interactive 1.28”, 3.5”, and 4.0” color TFT touch screen display modules (WT32-SC01)
-                for smart geysers & chimneys.</p>
-            </div>
-
-            <div class="glass-card">
-              <div class="card-icon"><i class="fa-solid fa-car-side"></i></div>
-              <h3 class="card-title">Automotive AIS-140</h3>
-              <p class="card-text">Commercial AIS-140 / AIS-123 compliant VTS telematics controllers with NavIC &
-                CAN-FD.</p>
-            </div>
-
-            <div class="glass-card">
-              <div class="card-icon"><i class="fa-solid fa-battery-three-quarters"></i></div>
-              <h3 class="card-title">Smart BMS & FOTA</h3>
-              <p class="card-text">4S-16S Battery Management Systems (TI BQ76942/BQ76952) and secure AES-256 encrypted
-                dual-bank FOTA bootloaders.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Matrix Section -->
-    <section id="skills">
-      <div class="container">
-        <div style="text-align: center;">
-          <div class="section-tag">Core Technical Stack</div>
-          <h2 class="section-title">Hardware & Firmware <span>Ecosystem</span></h2>
-          <p class="section-subtitle" style="margin: 0 auto 40px;">Comprehensive technical skills matrix extracted
-            directly from verified experience.</p>
-        </div>
-
-        <!-- Interactive Tech Stack Grid Widget (Matching Reference Design) -->
-        <div class="tech-stack-widget-wrapper">
-          <div class="widget-title-bar">
-            <i class="fa-solid fa-layer-group"></i> TECH STACK
-          </div>
-          <div class="tech-stack-grid-container">
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-stm32"><i class="fa-solid fa-microchip"></i></div>
-              <span class="tech-item-name">STM32</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-esp32"><i class="fa-solid fa-wifi"></i></div>
-              <span class="tech-item-name">ESP32</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-cpp"><i class="fa-solid fa-code"></i></div>
-              <span class="tech-item-name">C / C++</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-freertos"><i class="fa-solid fa-clock-rotate-left"></i></div>
-              <span class="tech-item-name">FreeRTOS</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-zephyr"><i class="fa-solid fa-wind"></i></div>
-              <span class="tech-item-name">Zephyr RTOS</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-lvgl"><i class="fa-solid fa-desktop"></i></div>
-              <span class="tech-item-name">LVGL / GUIs</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-can"><i class="fa-solid fa-car-side"></i></div>
-              <span class="tech-item-name">CAN-FD</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-mqtt"><i class="fa-solid fa-rss"></i></div>
-              <span class="tech-item-name">MQTT</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-tcp"><i class="fa-solid fa-network-wired"></i></div>
-              <span class="tech-item-name">TCP/IP</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-git"><i class="fa-brands fa-git-alt"></i></div>
-              <span class="tech-item-name">Git</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-altium"><i class="fa-solid fa-drafting-compass"></i></div>
-              <span class="tech-item-name">Altium</span>
-            </div>
-            <div class="tech-stack-item">
-              <div class="tech-icon-box icon-vscode"><i class="fa-solid fa-laptop-code"></i></div>
-              <span class="tech-item-name">VS Code</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-filter">
-          <button class="filter-btn active" data-filter="all">All Skills</button>
-          <button class="filter-btn" data-filter="mcu">Microcontrollers & Hardware</button>
-          <button class="filter-btn" data-filter="proto">Protocols & Connectivity</button>
-          <button class="filter-btn" data-filter="security">Security & RTOS</button>
-          <button class="filter-btn" data-filter="tools">IDE & Debugging Tools</button>
-        </div>
-
-        <div class="skills-grid">
-          <!-- Skill Card 1: ESP32 & Wireless MCUs -->
-          <div class="skill-card" data-category="mcu">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-esp32"><i class="fa-solid fa-wifi"></i></div>
-                <span class="skill-name">ESP32 & Wireless MCUs</span>
-              </div>
-              <span class="skill-badge">IoT & Displays</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">ESP32-C3, ESP32, WT32-SC01 touch displays with
-              ESP-IDF framework.</p>
-            <div class="skill-tags">
-              <span class="tag">ESP32-C3</span>
-              <span class="tag">WT32-SC01</span>
-              <span class="tag">ESP-IDF</span>
-              <span class="tag">Wi-Fi/BLE</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 2: STM32 Microcontrollers -->
-          <div class="skill-card" data-category="mcu">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-stm32"><i class="fa-solid fa-microchip"></i></div>
-                <span class="skill-name">STM32 & ARM Microcontrollers</span>
-              </div>
-              <span class="skill-badge">ARM Cortex-M</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">STM32F0, STM32F4, STM32G4, STM32H5 (TrustZone),
-              STM8 bare-metal & HAL.</p>
-            <div class="skill-tags">
-              <span class="tag">STM32H5</span>
-              <span class="tag">STM32G474</span>
-              <span class="tag">STM32F429</span>
-              <span class="tag">STM32F091</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 3: HT8/32, TI, CH32 & Microchip -->
-          <div class="skill-card" data-category="mcu">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-altium"><i class="fa-solid fa-memory"></i></div>
-                <span class="skill-name">HT8/32, TI, CH32 & Microchip</span>
-              </div>
-              <span class="skill-badge">Industrial MCUs</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Holtek HT8/HT32, TI controllers, CH32, Microchip
-              dsPIC30F3011, Raspberry Pi.</p>
-            <div class="skill-tags">
-              <span class="tag">HT8/32</span>
-              <span class="tag">TI MCUs</span>
-              <span class="tag">CH32</span>
-              <span class="tag">dsPIC30F3011</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 4: Hardware Design & Altium -->
-          <div class="skill-card" data-category="mcu">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-altium"><i class="fa-solid fa-drafting-compass"></i></div>
-                <span class="skill-name">Hardware Design & EDA</span>
-              </div>
-              <span class="skill-badge">Circuit Design</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Circuit designing using Altium Designer,
-              multi-layer PCB layout & validation.</p>
-            <div class="skill-tags">
-              <span class="tag">Altium Designer</span>
-              <span class="tag">Circuit Design</span>
-              <span class="tag">PCB Validation</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 5: Sensor Interfaces -->
-          <div class="skill-card" data-category="mcu">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-tcp"><i class="fa-solid fa-temperature-high"></i></div>
-                <span class="skill-name">Sensor Interfaces & Peripherals</span>
-              </div>
-              <span class="skill-badge">Hardware Sensing</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">IR, Ultrasonic, RFID, DHT11, OHRL, GWL, MEMS, Temp
-              SNS, ADC, Timers, RTC.</p>
-            <div class="skill-tags">
-              <span class="tag">IR Sensor</span>
-              <span class="tag">Ultrasonic</span>
-              <span class="tag">DHT11</span>
-              <span class="tag">MEMS</span>
-              <span class="tag">I2C RTC</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 6: Display Interfaces -->
-          <div class="skill-card" data-category="mcu">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-lvgl"><i class="fa-solid fa-desktop"></i></div>
-                <span class="skill-name">Display Interfaces (TFT / GLCD)</span>
-              </div>
-              <span class="skill-badge">HMI & Touch</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Segmented display, Matrix display, GLCD, 1.28”,
-              3.5”, 4.0” Color TFT Touch screens.</p>
-            <div class="skill-tags">
-              <span class="tag">1.28" / 3.5" / 4.0" TFT</span>
-              <span class="tag">GLCD</span>
-              <span class="tag">Matrix Display</span>
-              <span class="tag">Segmented LCD</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 7: Peripherals, Automotive & CAN -->
-          <div class="skill-card" data-category="proto">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-can"><i class="fa-solid fa-car-side"></i></div>
-                <span class="skill-name">Peripherals & Fieldbus</span>
-              </div>
-              <span class="skill-badge">Serial & Bus</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">UART, SPI, I2C, FDCAN, MODBUS (RS-485), ETH, USB,
-              SPI Flash, EEPROM, Serial Wire.</p>
-            <div class="skill-tags">
-              <span class="tag">FDCAN</span>
-              <span class="tag">MODBUS RS-485</span>
-              <span class="tag">SPI Flash</span>
-              <span class="tag">UART / I2C</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 8: Internet Protocols & Wireless -->
-          <div class="skill-card" data-category="proto">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-mqtt"><i class="fa-solid fa-rss"></i></div>
-                <span class="skill-name">Internet Protocols & Wireless</span>
-              </div>
-              <span class="skill-badge">Networking</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Bluetooth, Wi-Fi, TCP/IP, HTTPS, MQTTS, SMTP, SFTP,
-              WebSockets, IRNSS (NavIC), GSM, GPS, LWM2M.</p>
-            <div class="skill-tags">
-              <span class="tag">MQTT / MQTTS</span>
-              <span class="tag">LWM2M</span>
-              <span class="tag">BLE & Wi-Fi</span>
-              <span class="tag">IRNSS / GPS</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 9: Cryptography & Security -->
-          <div class="skill-card" data-category="security">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-zephyr"><i class="fa-solid fa-shield-halved"></i></div>
-                <span class="skill-name">Cryptography & FOTA Security</span>
-              </div>
-              <span class="skill-badge">Encrypted Boot</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">AES 128/256 (ECB, CBC), OpenSSL, WolfSSL, MbedTLS,
-              Secure Bootloaders, FOTA/COTA.</p>
-            <div class="skill-tags">
-              <span class="tag">AES-256</span>
-              <span class="tag">Secure Bootloader</span>
-              <span class="tag">FOTA</span>
-              <span class="tag">OpenSSL</span>
-              <span class="tag">MbedTLS</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 10: RTOS & Programming Languages -->
-          <div class="skill-card" data-category="security">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-freertos"><i class="fa-solid fa-clock-rotate-left"></i></div>
-                <span class="skill-name">RTOS & Programming Languages</span>
-              </div>
-              <span class="skill-badge">Real-Time Core</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Task Scheduling, Mutex, Semaphores, Event Flags,
-              Memory Management. C, C++, Python.</p>
-            <div class="skill-tags">
-              <span class="tag">Embedded C</span>
-              <span class="tag">C++</span>
-              <span class="tag">FreeRTOS</span>
-              <span class="tag">Mutex/Semaphore</span>
-              <span class="tag">Python</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 11: IDEs & Compilers -->
-          <div class="skill-card" data-category="tools">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-vscode"><i class="fa-solid fa-laptop-code"></i></div>
-                <span class="skill-name">Embedded IDEs & Compilers</span>
-              </div>
-              <span class="skill-badge">Development Suite</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">STM32CubeIDE, IAR-IDE, KEIL-IDE, ESP-IDF, HT32-IDE,
-              MPLAB IDE, ICP IDE, VS Code, Visual Studio.</p>
-            <div class="skill-tags">
-              <span class="tag">ESP-IDF</span>
-              <span class="tag">STM32CubeIDE</span>
-              <span class="tag">IAR-IDE</span>
-              <span class="tag">KEIL-IDE</span>
-              <span class="tag">MPLAB IDE</span>
-            </div>
-          </div>
-
-          <!-- Skill Card 12: Debugging & Test Tools -->
-          <div class="skill-card" data-category="tools">
-            <div class="skill-header">
-              <div class="skill-title-group">
-                <div class="skill-icon-badge icon-git"><i class="fa-brands fa-git-alt"></i></div>
-                <span class="skill-name">Hardware Debug & Test Software</span>
-              </div>
-              <span class="skill-badge">Instrumentation</span>
-            </div>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">SEGGER J-Link, ST-LINK, Logic Analyzers,
-              Oscilloscopes, Hercules, Wireshark, Git.</p>
-            <div class="skill-tags">
-              <span class="tag">J-Link</span>
-              <span class="tag">Hercules</span>
-              <span class="tag">Wireshark</span>
-              <span class="tag">Git</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Projects Showcase -->
-    <section id="projects">
-      <div class="container">
-        <div class="section-tag">Featured Accomplishments</div>
-        <h2 class="section-title">Production <span>Embedded Projects</span></h2>
-        <p class="section-subtitle">Real-world commercial firmware architectures, smart appliances, telematics hardware,
-          and BMS systems designed for production.</p>
-
-        <div class="projects-grid">
-          <!-- Project 1: BLDC Motor Driver -->
-          <div class="project-card">
-            <div class="project-banner">
-              <img src="bldc_project.png" alt="Smart Appliance BLDC Motor Driver Controller" class="project-banner-img">
-              <div class="project-banner-overlay"></div>
-              <span class="project-tag-overlay">BLDC Motor Control</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">Smart Appliance BLDC Motor Driver Controller</h3>
-              <p class="project-desc">Lead firmware design and validation for single-phase and 3-phase HV/LV BLDC motor
-                drivers powering exhaust fans and combined chimney modules with RTC, Temp SNS, and I²C heater control.
-              </p>
-              <div class="project-tech-stack">
-                <span class="project-tech">ESP32-C3</span>
-                <span class="project-tech">BLDC PWM</span>
-                <span class="project-tech">I2C RTC</span>
-                <span class="project-tech">Temp SNS</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline btn-sm open-project-modal" data-project="bldc_appliance">
-                  <i class="fa-solid fa-circle-info"></i> View Details
-                </button>
-                <a href="https://github.com/tecsantoshkumar" target="_blank" class="social-btn"
-                  style="width: 36px; height: 36px; font-size: 0.9rem;" aria-label="GitHub Repository">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 2: TFT Touch GUI -->
-          <div class="project-card">
-            <div class="project-banner">
-              <img src="tft_project.png" alt="Smart Appliance TFT Touch Display Interface" class="project-banner-img">
-              <div class="project-banner-overlay"></div>
-              <span class="project-tag-overlay">HMI & Touch GUI</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">Smart Appliance TFT Touch Display Interface</h3>
-              <p class="project-desc">Interactive color TFT touch display interfaces (1.28”, 3.5”, 4.0”) and Wi-Fi/BLE
-                IoT control frameworks for smart water geysers and kitchen chimneys using WT32-SC01 & ESP-IDF.</p>
-              <div class="project-tech-stack">
-                <span class="project-tech">WT32-SC01</span>
-                <span class="project-tech">ESP-IDF</span>
-                <span class="project-tech">TFT Touch</span>
-                <span class="project-tech">Wi-Fi / IR</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline btn-sm open-project-modal" data-project="tft_touch_gui">
-                  <i class="fa-solid fa-circle-info"></i> View Details
-                </button>
-                <a href="https://github.com/tecsantoshkumar" target="_blank" class="social-btn"
-                  style="width: 36px; height: 36px; font-size: 0.9rem;" aria-label="GitHub Repository">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 3: AIS-140 VTS -->
-          <div class="project-card">
-            <div class="project-banner">
-              <img src="ais140_project.png" alt="AIS-140 Automotive Vehicle Telematics Systems" class="project-banner-img">
-              <div class="project-banner-overlay"></div>
-              <span class="project-tag-overlay">Automotive Telematics</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">AIS-140 Automotive Vehicle Telematics Systems</h3>
-              <p class="project-desc">Commercial grade AIS-140 and AIS-123 compliant VTS firmware featuring dual-bank
-                FOTA, FDCAN, IRNSS (NavIC), and Quectel 4G LTE communication for commercial fleets.</p>
-              <div class="project-tech-stack">
-                <span class="project-tech">STM32H5</span>
-                <span class="project-tech">FDCAN</span>
-                <span class="project-tech">AES-256</span>
-                <span class="project-tech">Quectel 4G</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline btn-sm open-project-modal" data-project="ais140">
-                  <i class="fa-solid fa-circle-info"></i> View Details
-                </button>
-                <a href="https://github.com/tecsantoshkumar" target="_blank" class="social-btn"
-                  style="width: 36px; height: 36px; font-size: 0.9rem;" aria-label="GitHub Repository">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 4: Smart BMS -->
-          <div class="project-card">
-            <div class="project-banner">
-              <img src="bms_project.png" alt="Smart 4S - 16S Battery Management System (BMS)" class="project-banner-img">
-              <div class="project-banner-overlay"></div>
-              <span class="project-tag-overlay">EV & Energy Storage</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">Smart 4S - 16S Battery Management System (BMS)</h3>
-              <p class="project-desc">High precision lithium battery protection unit with active/passive cell balancing,
-                TI BQ76942/BQ76952 AFE drivers, CAN bus, BLE interface, and SPI Flash logging.</p>
-              <div class="project-tech-stack">
-                <span class="project-tech">STM32F091</span>
-                <span class="project-tech">TI BQ76952</span>
-                <span class="project-tech">BLE</span>
-                <span class="project-tech">CAN Bus</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline btn-sm open-project-modal" data-project="bms">
-                  <i class="fa-solid fa-circle-info"></i> View Details
-                </button>
-                <a href="https://github.com/tecsantoshkumar" target="_blank" class="social-btn"
-                  style="width: 36px; height: 36px; font-size: 0.9rem;" aria-label="GitHub Repository">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 5: Industrial Pump Controller -->
-          <div class="project-card">
-            <div class="project-banner">
-              <img src="pump_project.png" alt="Industrial Smart Pump Controller & Monitoring Gateway" class="project-banner-img">
-              <div class="project-banner-overlay"></div>
-              <span class="project-tag-overlay">Industrial IoT</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">Industrial Smart Pump Controller & Monitoring Gateway</h3>
-              <p class="project-desc">Heavy-duty industrial pump telemetry unit supporting Modbus RTU RS-485, MQTT cloud
-                telemetry, BLE setup, and 4G EC200U-CN cellular modem connectivity.</p>
-              <div class="project-tech-stack">
-                <span class="project-tech">STM32G474</span>
-                <span class="project-tech">Modbus RS-485</span>
-                <span class="project-tech">MQTT</span>
-                <span class="project-tech">Quectel 4G</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline btn-sm open-project-modal" data-project="pump">
-                  <i class="fa-solid fa-circle-info"></i> View Details
-                </button>
-                <a href="https://github.com/tecsantoshkumar" target="_blank" class="social-btn"
-                  style="width: 36px; height: 36px; font-size: 0.9rem;" aria-label="GitHub Repository">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 6: ESP32 UPS Telemetry -->
-          <div class="project-card">
-            <div class="project-banner">
-              <img src="ups_project.png" alt="ESP32 Remote UPS Power Telemetry System" class="project-banner-img">
-              <div class="project-banner-overlay"></div>
-              <span class="project-tag-overlay">Telemetry Platform</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">ESP32 Remote UPS Power Telemetry System</h3>
-              <p class="project-desc">Designed firmware and cloud backend telemetry architecture monitoring over 1,000+
-                industrial UPS units operating with STM8 and dsPIC controllers.</p>
-              <div class="project-tech-stack">
-                <span class="project-tech">ESP32</span>
-                <span class="project-tech">ESP-IDF</span>
-                <span class="project-tech">dsPIC30F</span>
-                <span class="project-tech">MQTT</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn btn-outline btn-sm open-project-modal" data-project="ups">
-                  <i class="fa-solid fa-circle-info"></i> View Details
-                </button>
-                <a href="https://github.com/tecsantoshkumar" target="_blank" class="social-btn"
-                  style="width: 36px; height: 36px; font-size: 0.9rem;" aria-label="GitHub Repository">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Work Experience Timeline -->
-    <section id="experience">
-      <div class="container">
-        <div class="section-tag">Career Journey</div>
-        <h2 class="section-title">Professional <span>Experience</span></h2>
-        <p class="section-subtitle">Track record in firmware development, BLDC motor control, smart appliances,
-          automotive standards, and IoT systems.</p>
-
-        <div class="timeline">
-          <!-- Job 1 -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 28 April 2025 — Currently Working
-                (4.10+ Yrs Total Exp)</span>
-              <h3 class="timeline-company">Senior Embedded Firmware Engineer</h3>
-              <div class="timeline-role">Smart Appliances & IoT Systems (New Delhi)</div>
-              <ul class="timeline-list">
-                <li>Leading firmware design and validation for BLDC motor driver and exhaust fan control systems,
-                  including single-phase and 3-phase HV/LV motor platforms.</li>
-                <li>Developed and optimized embedded control logic for BLDC and combined chimney modules, integrating
-                  RTC, Temp SNS, and heater control over I²C and ESP32-C3.</li>
-                <li>Designed and implemented color TFT touch display interfaces (1.28”, 3.5”, 4.0”) and Wi-Fi–enabled
-                  control systems for smart geysers and chimneys using WT32-SC01 and ESP-IDF frameworks.</li>
-                <li>Delivered complete IoT chimney and smart ventilation solutions, integrating TFT touch displays, IR
-                  control, and mobile app connectivity.</li>
-                <li>Debugged and validated exhaust fan and ventilation PCBs, ensuring reliable BLDC motor performance
-                  and control logic stability.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Job 2 -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 12 Dec 2022 — 10 April 2025</span>
-              <h3 class="timeline-company">Senior Embedded Systems Engineer</h3>
-              <div class="timeline-role">Automotive Telematics & BMS (New Delhi)</div>
-              <ul class="timeline-list">
-                <li>Engineered commercial AIS-140 and AIS-123 Vehicle Tracking Systems using STM32F0 and STM32H5 series
-                  microcontrollers with Quectel EC200U-CN 4G LTE modems.</li>
-                <li>Developed Secure Bootloaders and dual-bank external SPI Flash FOTA update mechanisms with
-                  AES-128/256 encryption and cryptographic integrity verification.</li>
-                <li>Designed 4S, 8S, and 16S Smart Battery Management Systems (BMS) with TI BQ76942/BQ76952 AFEs, BLE
-                  telemetry, CAN Bus, and cell balancing routines.</li>
-                <li>Architected Industrial Smart Pump Controllers (STM32G474) with Modbus RTU RS-485, MQTT, BLE, and
-                  internal/external flash logging.</li>
-                <li>Built Driver Monitoring System (DMS) with Voice Alert box integrated into 4G fleet management
-                  gateways.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Job 3 -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 17 Aug 2021 — 30 Nov 2022</span>
-              <h3 class="timeline-company">Embedded Software Engineer</h3>
-              <div class="timeline-role">Power Electronics & Remote Monitoring (Gurugram, Haryana)</div>
-              <ul class="timeline-list">
-                <li>Developed low-level peripheral drivers and application software for High-Performance Power
-                  Controllers (STM8, STM32, dsPIC30F3011).</li>
-                <li>Implemented software routines for Inverters and LCD display user interfaces using STM8 and
-                  dsPIC30F3011.</li>
-                <li>Designed firmware architecture using ESP32 & ESP-IDF framework for remote monitoring and control of
-                  over 1,000 UPS units deployed in production environments.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-info">
-            <div class="section-tag">Get in Touch</div>
-            <h2 class="section-title">Let's Collaborate on <span>Embedded Projects</span></h2>
-            <p style="color: var(--text-muted); margin-bottom: 32px;">
-              Interested in discussing firmware architecture, BLDC motor drivers, smart appliances, automotive
-              telematics, BMS development, or senior embedded engineering positions? Reach out directly!
-            </p>
-
-            <div class="contact-info-list">
-              <div class="contact-info-item">
-                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
-                <div class="contact-detail">
-                  <label>Location</label>
-                  <p>Janakpuri, Mayapuri, New Delhi, India</p>
-                </div>
-              </div>
-
-              <div class="contact-info-item">
-                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-                <div class="contact-detail">
-                  <label>Email Address</label>
-                  <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=tecsantoshkumar63@gmail.com"
-                      target="_blank">tecsantoshkumar63@gmail.com</a></p>
-                </div>
-              </div>
-
-              <div class="contact-info-item">
-                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
-                <div class="contact-detail">
-                  <label>Phone / WhatsApp</label>
-                  <p><a href="tel:+916306753746">+91 6306753746</a></p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Form -->
-          <div class="contact-form-wrapper">
-            <form class="contact-form" id="contactForm">
-              <h3
-                style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 24px; color: var(--text-main);">
-                Send a Message</h3>
-
-              <div id="formStatus" style="display: none; margin-bottom: 20px; font-size: 0.9rem;"></div>
-
-              <div class="form-group">
-                <label for="formName">Your Name</label>
-                <input type="text" id="formName" class="form-control" placeholder="e.g. Alex Johnson" required>
-              </div>
-
-              <div class="form-group">
-                <label for="formEmail">Email Address</label>
-                <input type="email" id="formEmail" class="form-control" placeholder="alex@company.com" required>
-              </div>
-
-              <div class="form-group">
-                <label for="formMessage">Message / Project Inquiry</label>
-                <textarea id="formMessage" class="form-control"
-                  placeholder="Hi Santosh, I'd like to discuss an embedded firmware project..." required></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary" style="width: 100%;">
-                <i class="fa-solid fa-paper-plane"></i> Send Direct Message
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
+    <section id="overview">
+      <div class="container"><div class="doc">
+<h2 class="section-title">How this experience meets JJM needs</h2>
+  <div class="scroll"><table class="">
+    <tr><th style="width:35%">What the project needs</th><th>Relevant experience</th></tr>
+    <tr><td>Pump-house monitoring over 4G</td><td>Pump Monitoring System on STM32 with a Quectel 4G modem: Modbus RS-485, MQTT, HTTP, BLE and flash storage</td></tr>
+    <tr><td>Reservoir and borewell levels</td><td>Interfacing of overhead reservoir level (OHR) and ground water level (GWL) sensors</td></tr>
+    <tr><td>Tracking of tankers and service vehicles</td><td>VTS firmware for the Jio, TML and Accolade programmes, including AIS-140 devices with GPS and IRNSS (NavIC)</td></tr>
+    <tr><td>Protection against tampered firmware</td><td>Secure bootloader; AES-128/256; WolfSSL, MbedTLS and OpenSSL</td></tr>
+    <tr><td>Remote maintenance</td><td>Secure FOTA (firmware), COTA (configuration) and DFOTA (differential firmware) updates</td></tr>
+    <tr><td>Site access and operator presence</td><td>Face detection on embedded Linux</td></tr>
+    <tr><td>Many devices on one platform</td><td>ESP32 remote monitoring architecture for UPS units, designed to support over 1,000 installed devices</td></tr>
+  </table></div>
+  <div class="note"><p><b>How to read this profile.</b> “Delivered” describes work done in my employment. “Proposed” describes the design I offer for this project, to be finalised against the tender specification.</p></div>
+      </div></div>
     </section>
   </main>
 
@@ -935,24 +182,21 @@ void I2C_TempSensor_ReadTask(void *pvParameters) {
         <!-- Col 1: Brand & Bio -->
         <div class="footer-col footer-brand-col">
           <a href="index.html" class="nav-brand" style="margin-bottom: 14px; display: inline-flex;">
-            <img src="profile.png" alt="Tec Santosh Kumar" class="brand-avatar">
+            <img src="proposal/portrait.png" alt="Tec Santosh Kumar" class="brand-avatar">
             <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
           </a>
-          <p class="footer-bio">
-            Senior Embedded Firmware Engineer with <strong>4.10+ years of experience</strong> engineering BLDC motor
-            drivers, TFT touch GUIs, automotive telematics, and Smart BMS.
-          </p>
+          <p class="footer-bio">Senior Embedded Engineer with 5+ years of experience in water telemetry, vehicle tracking and secure firmware updates.</p>
 
           <div class="footer-tech-chips">
             <span class="chip">STM32</span>
-            <span class="chip">ESP32-C3</span>
+            <span class="chip">AIS-140</span>
             <span class="chip">FreeRTOS</span>
             <span class="chip">FDCAN</span>
             <span class="chip">Altium</span>
           </div>
 
           <div class="footer-status-badge">
-            <span class="pulse-dot"></span> Open for High-Impact Firmware Projects
+            <span class="pulse-dot"></span> Open to JJM and VTS projects
           </div>
         </div>
 
@@ -960,13 +204,12 @@ void I2C_TempSensor_ReadTask(void *pvParameters) {
         <div class="footer-col">
           <h4 class="footer-heading">Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
-            <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> Engineering Profile</a></li>
-            <li><a href="#firmware-ide"><i class="fa-solid fa-chevron-right"></i> Firmware IDE</a></li>
-            <li><a href="#skills"><i class="fa-solid fa-chevron-right"></i> Tech Ecosystem</a></li>
-            <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Featured Projects</a></li>
-            <li><a href="#experience"><i class="fa-solid fa-chevron-right"></i> Career Journey</a></li>
-            <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact Me</a></li>
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="experience.html"><i class="fa-solid fa-chevron-right"></i> Experience</a></li>
+            <li><a href="skills.html"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
           </ul>
         </div>
 
@@ -974,13 +217,11 @@ void I2C_TempSensor_ReadTask(void *pvParameters) {
         <div class="footer-col">
           <h4 class="footer-heading">Firmware Expertise</h4>
           <ul class="footer-links">
-            <li><a href="#skills"><i class="fa-solid fa-microchip"></i> STM32 & ESP32-C3 Firmware</a></li>
-            <li><a href="#projects"><i class="fa-solid fa-fan"></i> BLDC Motor Speed Drivers</a></li>
-            <li><a href="#projects"><i class="fa-solid fa-desktop"></i> WT32-SC01 TFT Touch GUIs</a></li>
-            <li><a href="#projects"><i class="fa-solid fa-car-side"></i> AIS-140 & CAN-FD Telematics</a></li>
-            <li><a href="#projects"><i class="fa-solid fa-battery-three-quarters"></i> Smart 4S-16S BMS Protection</a>
-            </li>
-            <li><a href="#skills"><i class="fa-solid fa-lock"></i> Encrypted Dual-Bank FOTA</a></li>
+            <li><a href="jjm.html"><i class="fa-solid fa-droplet"></i> JJM Water Telemetry</a></li>
+            <li><a href="vts.html"><i class="fa-solid fa-truck"></i> AIS-140 Vehicle Tracking</a></li>
+            <li><a href="security.html"><i class="fa-solid fa-shield-halved"></i> Secure Bootloader</a></li>
+            <li><a href="security.html"><i class="fa-solid fa-cloud-arrow-down"></i> FOTA, COTA and DFOTA</a></li>
+            <li><a href="face-detection.html"><i class="fa-solid fa-camera"></i> Linux Face Detection</a></li>
           </ul>
         </div>
 
@@ -989,7 +230,7 @@ void I2C_TempSensor_ReadTask(void *pvParameters) {
           <h4 class="footer-heading">Direct Contact</h4>
           <div class="footer-contact-item">
             <i class="fa-solid fa-location-dot"></i>
-            <span>Janakpuri, Mayapuri, New Delhi, India</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Sector+141,+Noida,+Uttar+Pradesh+201304" target="_blank" rel="noopener">Sector 141, Noida, Uttar Pradesh 201304</a>
           </div>
           <div class="footer-contact-item">
             <i class="fa-solid fa-envelope"></i>
@@ -1016,26 +257,13 @@ void I2C_TempSensor_ReadTask(void *pvParameters) {
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 <strong>Tec Santosh Kumar</strong>. All Rights Reserved. Engineered with Low-Power Precision ⚡</p>
-        <a href="#home" class="back-to-top" title="Back to top">
+        <p>&copy; 2026 <strong>Tec Santosh Kumar</strong>. All Rights Reserved. </p>
+        <a href="#top" class="back-to-top" aria-label="Back to top" title="Back to top">
           <i class="fa-solid fa-arrow-up"></i>
         </a>
       </div>
     </div>
   </footer>
-
-  <!-- Project Details Modal -->
-  <div class="modal-overlay" id="projectModal">
-    <div class="modal-content">
-      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
-      <h3 id="modalTitle"
-        style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--accent-cyan); margin-bottom: 16px;">
-        Project Details</h3>
-      <div id="modalBody" style="font-size: 0.95rem; line-height: 1.7; color: var(--text-muted);">
-        <!-- Dynamic Content -->
-      </div>
-    </div>
-  </div>
 
   <!-- Floating AI Chatbot Launcher Trigger -->
   <button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Assistant">
@@ -1068,29 +296,23 @@ void I2C_TempSensor_ReadTask(void *pvParameters) {
           <i class="fa-solid fa-robot"></i>
         </div>
         <div class="chat-msg-bubble-container">
-          <div class="chat-msg-bubble">
-            Hello! I am Tec Santosh Kumar's AI Firmware Assistant. 👋 Ask me anything about BLDC motor drivers, 4S-16S Smart
-            BMS, TFT touch GUIs, automotive AIS-140 telematics, or how to contact Tec Santosh! 😊
-          </div>
+          <div class="chat-msg-bubble">Hello! Ask me about Santosh's work on JJM water telemetry, vehicle tracking, secure updates or Linux face detection.</div>
           <div class="chat-msg-meta">Just now</div>
         </div>
       </div>
     </div>
 
     <div class="chatbot-options" id="chatbotOptions">
-      <button class="chatbot-option-btn" data-question="What BLDC motor drivers has Santosh developed?">🌀 BLDC Motor
-        Control</button>
-      <button class="chatbot-option-btn" data-question="Tell me about 4S-16S Smart BMS">🔋 Smart 4S-16S BMS</button>
-      <button class="chatbot-option-btn" data-question="What are the details of AIS-140 telematics?">🚗 AIS-140
-        Telematics</button>
-      <button class="chatbot-option-btn" data-question="Which TFT touch displays were created?">🖥️ TFT Touch
-        GUIs</button>
-      <button class="chatbot-option-btn" data-question="How can I contact Santosh?">📞 Contact Info</button>
+      <button class="chatbot-option-btn" data-question="Tell me about JJM water telemetry">JJM Water</button>
+      <button class="chatbot-option-btn" data-question="Tell me about VTS">Vehicle Tracking</button>
+      <button class="chatbot-option-btn" data-question="How are secure FOTA, COTA and DFOTA done?">Secure Updates</button>
+      <button class="chatbot-option-btn" data-question="Tell me about Linux face detection">Face Detection</button>
+      <button class="chatbot-option-btn" data-question="How can I contact Santosh?">Contact Info</button>
     </div>
 
     <div class="chatbot-footer">
       <input type="text" class="chatbot-input" id="chatbotInput"
-        placeholder="Ask about BLDC drivers, BMS, STM32, ESP32..." autocomplete="off">
+        placeholder="Ask about JJM, VTS, FOTA..." autocomplete="off">
       <button class="chatbot-send-btn" id="chatbotSend" title="Send Message">
         <i class="fa-solid fa-paper-plane"></i>
       </button>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Santosh Kumar - Technical Capability Profile: JJM Water Telemetry and Vehicle Tracking</title>
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#16232e;--mute:#53626e;--line:#c9d3d9;--deep:#0c3b4d;--water:#0f6f86;--tint:#eaf3f5;--amber:#a85a0a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:10pt/1.45 "Segoe UI",Arial,sans-serif;color:var(--ink);background:#8b979e}
+.page{width:210mm;height:297mm;background:#fff;margin:0 auto 8mm;padding:17mm 18mm 20mm;position:relative;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+@media print{body{background:#fff}.page{margin:0}}
+h1,h2,h3,th,.num{font-family:Bahnschrift,"Segoe UI Semibold","Segoe UI",sans-serif}
+h1{font-size:29pt;line-height:1.08;font-weight:600}
+h2{font-size:19pt;line-height:1.15;font-weight:600;color:var(--deep);margin-bottom:2.5mm}
+h3{font-size:12pt;font-weight:600;color:var(--deep);margin:6mm 0 2mm}
+p{margin-bottom:2.5mm}
+.lead{font-size:11pt;color:var(--mute);max-width:158mm;margin-bottom:5mm}
+table{width:100%;border-collapse:collapse;font-size:9.2pt;line-height:1.38}
+th{text-align:left;font-weight:600;font-size:9.2pt;color:#fff;background:var(--deep);padding:1.8mm 2.5mm}
+td{padding:1.9mm 2.5mm;border-bottom:.25mm solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+ul{padding-left:4.5mm}li{margin-bottom:1.2mm}
+.foot{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--mute);border-top:.25mm solid var(--line);padding-top:2mm}
+.cover{background:var(--deep);color:#fff;margin:-17mm -18mm 8mm;padding:17mm 18mm 12mm;display:grid;grid-template-columns:1fr 37mm;gap:9mm;align-items:end}
+.cover p{margin:4mm 0 0;font-size:11.5pt;color:#d5e6eb}
+.cover .for{margin:0 0 5mm;font-size:10pt}
+.cover img{width:37mm;height:38.5mm;object-fit:cover;object-position:top;background:#fff;display:block}
+.who{display:grid;grid-template-columns:1.25fr 1fr 1.3fr;gap:6mm;margin-bottom:6mm}
+.who b{display:block;font-size:10.5pt}.who span{color:var(--mute);font-size:9.2pt}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9mm}
+.note{background:var(--tint);padding:3.5mm 4.5mm;font-size:9.4pt;margin-top:5mm}
+.note p:last-child{margin:0}
+svg{display:block;width:100%;height:auto;margin:2mm 0 3mm}
+svg text{font-family:"Segoe UI",Arial,sans-serif;fill:var(--ink);font-size:11px}
+svg .t{font-weight:600;font-size:12px}svg .w{fill:#fff}svg .m{fill:var(--mute);font-size:10.5px}
+.job{display:grid;grid-template-columns:50mm 1fr;gap:4mm;padding:3mm 0;border-bottom:.25mm solid var(--line)}
+.job .d{color:var(--mute);font-size:9.2pt}.job b{font-size:10.8pt}.job p{margin:.5mm 0 1.5mm;color:var(--mute)}
+a{color:inherit;text-decoration:none}
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="cover">
+    <div>
+      <p class="for">Submitted in support of a Jal Jeevan Mission (JJM) project proposal</p>
+      <h1>Technical Capability Profile</h1>
+      <p>Secure 4G telemetry for rural water supply and vehicle tracking</p>
+    </div>
+    <img src="portrait.png" alt="Santosh Kumar">
+  </div>
+  <div class="who">
+    <div><b>Santosh Kumar</b><span>Senior Embedded Engineer<br>B.Tech, Electrical &amp; Electronics</span></div>
+    <div><b>5+ years</b><span>Embedded firmware,<br>August 2021 to present</span></div>
+    <div><b>+91 63067 53746</b><span>tecsantoshkumar63@gmail.com<br>Sector 141, Noida, UP 201304</span></div>
+  </div>
+  <p>I design firmware for devices that work unattended in the field and report over 4G. My background covers pump monitoring, three vehicle tracking (VTS) programmes and remote monitoring of UPS units. A JJM water scheme needs the same foundations: dependable sensing, data that survives network loss, and devices that can be updated securely without a site visit.</p>
+  <h3>How this experience meets JJM needs</h3>
+  <table>
+    <tr><th style="width:35%">What the project needs</th><th>Relevant experience</th></tr>
+    <tr><td>Pump-house monitoring over 4G</td><td>Pump Monitoring System on STM32 with a Quectel 4G modem: Modbus RS-485, MQTT, HTTP, BLE and flash storage</td></tr>
+    <tr><td>Reservoir and borewell levels</td><td>Interfacing of overhead reservoir level (OHR) and ground water level (GWL) sensors</td></tr>
+    <tr><td>Tracking of tankers and service vehicles</td><td>VTS firmware for the Jio, TML and Accolade programmes, including AIS-140 devices with GPS and IRNSS (NavIC)</td></tr>
+    <tr><td>Protection against tampered firmware</td><td>Secure bootloader; AES-128/256; WolfSSL, MbedTLS and OpenSSL</td></tr>
+    <tr><td>Remote maintenance</td><td>Secure FOTA (firmware), COTA (configuration) and DFOTA (differential firmware) updates</td></tr>
+    <tr><td>Site access and operator presence</td><td>Face detection on embedded Linux</td></tr>
+    <tr><td>Many devices on one platform</td><td>ESP32 remote monitoring architecture for UPS units, designed to support over 1,000 installed devices</td></tr>
+  </table>
+  <div class="note"><p><b>How to read this profile.</b> “Delivered” describes work done in my employment. “Proposed” describes the design I offer for this project, to be finalised against the tender specification.</p></div>
+  <div class="foot"><span>Santosh Kumar | Technical Capability Profile</span><span>1 of 6</span></div>
+</section>
+
+<section class="page">
+  <h2>JJM water supply telemetry</h2>
+  <p class="lead">JJM aims to give every rural household a working tap with at least 55 litres per person per day, of prescribed quality, on a regular basis. Telemetry shows whether each scheme is achieving that.</p>
+  <h3>Delivered: Pump Monitoring System</h3>
+  <p>Built at EDS India Pvt Ltd on an STM32 controller and Quectel 4G modem. The unit reads field equipment over Modbus RS-485, stores records in flash and reports over MQTT and HTTP. BLE provides a local connection at the site.</p>
+  <h3>Proposed: scheme architecture</h3>
+  <svg viewBox="0 0 660 218" role="img" aria-label="Sensors feed an STM32 telemetry unit, which sends encrypted data over 4G to a server and dashboard; updates and settings return to the unit">
+    <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" fill="#0f6f86"/></marker></defs>
+    <g fill="#eaf3f5"><rect x="0" y="8" width="150" height="150"/><rect x="455" y="8" width="205" height="150"/></g>
+    <rect x="200" y="8" width="160" height="150" fill="#0c3b4d"/>
+    <text class="t" x="12" y="30">Field sensors</text>
+    <text x="12" y="54">Flow and pressure</text><text x="12" y="74">Reservoir level</text><text x="12" y="94">Ground water level</text><text x="12" y="114">Residual chlorine</text><text x="12" y="134">Pump electrical data</text>
+    <text class="t w" x="212" y="30">Telemetry unit</text>
+    <text class="w" x="212" y="54">STM32 with RTOS</text><text class="w" x="212" y="74">Modbus and analog inputs</text><text class="w" x="212" y="94">Flash store-and-forward</text><text class="w" x="212" y="114">Secure boot</text><text class="w" x="212" y="134">Watchdog, battery backup</text>
+    <text class="t" x="467" y="30">Server and dashboard</text>
+    <text x="467" y="54">Scheme status and trends</text><text x="467" y="74">Alarms and daily reports</text><text x="467" y="94">Tanker positions from VTS</text><text x="467" y="114">Device health</text><text x="467" y="134">Update and settings control</text>
+    <g stroke="#0f6f86" stroke-width="1.8" fill="none"><path d="M152 83H197" marker-end="url(#a)"/><path d="M362 83H452" marker-end="url(#a)"/><path d="M557 160V190H280V162" marker-end="url(#a)"/></g>
+    <text class="m" x="407" y="60" text-anchor="middle">4G LTE</text><text class="m" x="407" y="74" text-anchor="middle">MQTT + TLS</text>
+    <text class="m" x="418" y="207" text-anchor="middle">Signed firmware (FOTA, DFOTA) and settings (COTA)</text>
+  </svg>
+  <h3>Proposed: what each scheme reports</h3>
+  <table>
+    <tr><th style="width:27%">Measurement</th><th style="width:29%">Typical interface</th><th>What it tells the department</th></tr>
+    <tr><td>Flow and total volume</td><td>Modbus RS-485 or pulse</td><td>Quantity supplied, compared with the 55 lpcd norm</td></tr>
+    <tr><td>Line pressure</td><td>4–20 mA</td><td>Whether water reaches the end of the network; possible leaks</td></tr>
+    <tr><td>Reservoir level</td><td>4–20 mA or RS-485</td><td>Storage available, overflow and dry-tank alarms</td></tr>
+    <tr><td>Ground water level</td><td>4–20 mA or RS-485</td><td>Source sustainability and dry-run risk</td></tr>
+    <tr><td>Residual chlorine</td><td>Modbus RS-485</td><td>Whether disinfection is being maintained</td></tr>
+    <tr><td>Pump supply and run hours</td><td>Modbus energy meter</td><td>Supply regularity, power failures and pump faults</td></tr>
+  </table>
+  <div class="note"><p><b>When the network fails,</b> the unit keeps time-stamped readings in flash and sends them in order once 4G returns, so a coverage gap does not become a gap in the supply record.</p></div>
+  <div class="foot"><span>Santosh Kumar | Technical Capability Profile</span><span>2 of 6</span></div>
+</section>
+
+<section class="page">
+  <h2>Vehicle tracking systems (VTS)</h2>
+  <p class="lead">Firmware for three tracking programmes, each combining satellite positioning, vehicle data, 4G reporting and remote update on one device.</p>
+  <h3>Delivered: VTS programmes at EDS India Pvt Ltd</h3>
+  <table>
+    <tr><th style="width:19%">Programme</th><th style="width:25%">Platform</th><th style="width:27%">Connectivity</th><th>Vehicle, position and security</th></tr>
+    <tr><td>Jio VTS<br>(AIS-140)</td><td>STM32F0 with Quectel EC200U</td><td>TCP, MQTT, HTTP, LwM2M</td><td>CAN, IRNSS, AES-128/256, bootloader, FOTA</td></tr>
+    <tr><td>TML VTS</td><td>STM32 with Quectel 4G modem</td><td>MQTT, HTTP</td><td>FDCAN, IRNSS, AES-128, secure bootloader, FOTA</td></tr>
+    <tr><td>Accolade VTS<br>(AIS-140)</td><td>STM32 with Quectel 4G modem</td><td>TCP, MQTT, HTTP, CDAC</td><td>FDCAN, IRNSS, bootloader, FOTA</td></tr>
+  </table>
+  <h3>Delivered: related vehicle electronics</h3>
+  <ul>
+    <li><b>4G instrument cluster:</b> TCP/IP, CAN, GNSS and motor control on STM32 with a Quectel 4G modem.</li>
+    <li><b>Driver monitoring system with voice box:</b> 4G gateway using UART, Modbus RS-485 and flash.</li>
+  </ul>
+  <h3>How the tracking firmware is organised</h3>
+  <svg viewBox="0 0 660 172" role="img" aria-label="Position, vehicle and safety inputs feed the STM32 tracking firmware, which reports to transport and fleet servers">
+    <g fill="#eaf3f5"><rect x="0" y="6" width="170" height="46"/><rect x="0" y="62" width="170" height="46"/><rect x="0" y="118" width="170" height="46"/><rect x="490" y="6" width="170" height="74"/><rect x="490" y="90" width="170" height="74"/></g>
+    <rect x="225" y="6" width="210" height="158" fill="#0c3b4d"/>
+    <text class="t" x="12" y="26">Position</text><text x="12" y="42">GPS and IRNSS (NavIC)</text>
+    <text class="t" x="12" y="82">Vehicle</text><text x="12" y="98">CAN / FDCAN, ignition</text>
+    <text class="t" x="12" y="138">Safety</text><text x="12" y="154">Emergency button, tamper</text>
+    <text class="t w" x="238" y="30">STM32 tracking firmware</text><text class="w" x="238" y="56">RTOS tasks and event handling</text><text class="w" x="238" y="78">Packet building and encryption</text><text class="w" x="238" y="100">Flash storage when offline</text><text class="w" x="238" y="122">Quectel 4G modem control</text><text class="w" x="238" y="144">Bootloader and FOTA</text>
+    <text class="t" x="502" y="30">Live reporting</text><text x="502" y="48">Position, speed, health</text><text x="502" y="66">and stored history</text>
+    <text class="t" x="502" y="114">Priority alerts</text><text x="502" y="132">Emergency, tamper</text><text x="502" y="150">and power removal</text>
+    <g stroke="#0f6f86" stroke-width="1.8"><path d="M172 29H222" marker-end="url(#a)"/><path d="M172 85H222" marker-end="url(#a)"/><path d="M172 141H222" marker-end="url(#a)"/><path d="M437 43H487" marker-end="url(#a)"/><path d="M437 127H487" marker-end="url(#a)"/></g>
+  </svg>
+  <h3>Proposed: VTS within a JJM project</h3>
+  <table>
+    <tr><th style="width:31%">Vehicle</th><th>Use</th></tr>
+    <tr><td>Water tankers</td><td>Confirm trips to habitations during shortages, with route, arrival time and stops</td></tr>
+    <tr><td>Maintenance teams</td><td>Send the nearest team to a pump or pipeline alarm and record the time on site</td></tr>
+    <tr><td>Water-testing vehicles</td><td>Match sampling visits to the scheme location and time</td></tr>
+  </table>
+  <div class="foot"><span>Santosh Kumar | Technical Capability Profile</span><span>3 of 6</span></div>
+</section>
+
+<section class="page">
+  <h2>Secure bootloader and over-the-air updates</h2>
+  <p class="lead">Water and vehicle units sit in places anyone can reach. Each device should run only approved firmware, and recover by itself if an update goes wrong.</p>
+  <p><b>Delivered experience:</b> secure bootloaders and FOTA on STM32 VTS products, with update images held in external SPI flash, AES-128/256 encryption and integrity checks before installation.</p>
+  <h3>Proposed: secure boot sequence</h3>
+  <svg viewBox="0 0 660 122" role="img" aria-label="Boot sequence: power on, verify signature, check version, run application; any failure restores the last good firmware">
+    <g fill="#0c3b4d"><rect x="0" y="6" width="138" height="54"/><rect x="174" y="6" width="138" height="54"/><rect x="348" y="6" width="138" height="54"/><rect x="522" y="6" width="138" height="54"/></g>
+    <rect x="174" y="90" width="312" height="28" fill="#fbeedd"/>
+    <text class="t w" x="10" y="28">1. Power on</text><text class="w" x="10" y="47">Locked bootloader</text>
+    <text class="t w" x="184" y="28">2. Verify signature</text><text class="w" x="184" y="47">Stored public key</text>
+    <text class="t w" x="358" y="28">3. Check version</text><text class="w" x="358" y="47">Block older firmware</text>
+    <text class="t w" x="532" y="28">4. Run application</text><text class="w" x="532" y="47">Watchdog active</text>
+    <text x="330" y="108" text-anchor="middle">If any check fails: restore last good firmware and report</text>
+    <g stroke="#0f6f86" stroke-width="1.8"><path d="M140 33H171" marker-end="url(#a)"/><path d="M314 33H345" marker-end="url(#a)"/><path d="M488 33H519" marker-end="url(#a)"/><path d="M243 62V87" marker-end="url(#a)"/><path d="M417 62V87" marker-end="url(#a)"/></g>
+  </svg>
+  <h3>Three kinds of remote update</h3>
+  <table>
+    <tr><th style="width:18%"></th><th>Secure FOTA</th><th>Secure DFOTA</th><th>Secure COTA</th></tr>
+    <tr><td>What is sent</td><td>Complete firmware image</td><td>Only the difference between two firmware versions</td><td>Settings, with no change to firmware</td></tr>
+    <tr><td>Best used for</td><td>Major releases and recovery</td><td>Small fixes across many devices on limited data plans</td><td>Server address, reporting interval, alarm limits, sensor scaling</td></tr>
+    <tr><td>Checks before use</td><td>Signature, hash, hardware model and version</td><td>Correct base version, then signature and hash of the rebuilt image</td><td>Sender authentication, permitted range and settings version</td></tr>
+    <tr><td>If it fails</td><td>Return to the previous image</td><td>Keep the running image and request full FOTA</td><td>Restore the last working settings</td></tr>
+  </table>
+  <h3>Proposed: safeguards</h3>
+  <div class="two">
+    <ul><li>TLS connection with server certificate checking</li><li>AES-256 encrypted update packages</li><li>Private signing key kept off the device and off the update server</li><li>A separate identity and key for every device</li></ul>
+    <ul><li>Debug port locked on production units</li><li>Download resumes after a dropped connection</li><li>New firmware confirmed only after a health check</li><li>Release to a small group first, then in stages</li></ul>
+  </div>
+  <div class="note"><p><b>Pump safety:</b> a unit downloads in the background but restarts only when the pump is in a safe state, so an update does not interrupt supply.</p></div>
+  <div class="foot"><span>Santosh Kumar | Technical Capability Profile</span><span>4 of 6</span></div>
+</section>
+
+<section class="page">
+  <h2>Face detection on embedded Linux</h2>
+  <p class="lead">Face detection runs on the device itself, so a site or vehicle can respond without sending continuous video over 4G.</p>
+  <svg viewBox="0 0 660 66" role="img" aria-label="Camera capture, image preparation, face detection, decision, then event over 4G">
+    <g fill="#eaf3f5"><rect x="0" y="6" width="108" height="54"/><rect x="138" y="6" width="108" height="54"/><rect x="414" y="6" width="108" height="54"/><rect x="552" y="6" width="108" height="54"/></g><rect x="276" y="6" width="108" height="54" fill="#0c3b4d"/>
+    <text class="t" x="9" y="28">Capture</text><text x="9" y="46">Linux camera</text><text class="t" x="147" y="28">Prepare</text><text x="147" y="46">Resize, light</text><text class="t w" x="285" y="28">Detect</text><text class="w" x="285" y="46">Find the face</text><text class="t" x="423" y="28">Decide</text><text x="423" y="46">Apply site rule</text><text class="t" x="561" y="28">Report</text><text x="561" y="46">Event over 4G</text>
+    <g stroke="#0f6f86" stroke-width="1.8"><path d="M110 33H135" marker-end="url(#a)"/><path d="M248 33H273" marker-end="url(#a)"/><path d="M386 33H411" marker-end="url(#a)"/><path d="M524 33H549" marker-end="url(#a)"/></g>
+  </svg>
+  <div class="two">
+    <div><h3>Proposed: at the pump house</h3><ul><li>Record that a person was present during a scheduled operator visit</li><li>Raise an alert when someone enters outside permitted hours</li><li>Link the event to pump and door status</li></ul></div>
+    <div><h3>Proposed: in the vehicle</h3><ul><li>Confirm that a driver is in position</li><li>Trigger a voice alert when the face is not visible while moving</li><li>Send the event with vehicle position and time</li></ul></div>
+  </div>
+  <div class="note"><p><b>Detection is not identification.</b> This function finds that a face is present; it does not establish whose it is. If the project needs named attendance, face recognition would be scoped separately with consent, retention limits and data protection approval. By default, only the event is sent and images are not kept.</p></div>
+  <h3>Technical skills</h3>
+  <table>
+    <tr><th style="width:27%">Area</th><th>Tools and technologies</th></tr>
+    <tr><td>Controllers</td><td>STM32, ESP32, HT8/HT32, TI, CH32, Microchip dsPIC, Raspberry Pi</td></tr>
+    <tr><td>Languages and systems</td><td>C, C++, Python; RTOS scheduling, mutexes, semaphores, event flags; embedded Linux</td></tr>
+    <tr><td>Field interfaces</td><td>Modbus RS-485, CAN, FDCAN, UART, SPI, I²C, ADC, Ethernet, USB</td></tr>
+    <tr><td>Connectivity</td><td>4G/GSM, MQTTS, HTTPS, TCP/IP, LwM2M, WebSocket, SFTP, Wi-Fi, Bluetooth</td></tr>
+    <tr><td>Positioning</td><td>GPS, IRNSS (NavIC)</td></tr>
+    <tr><td>Security</td><td>Secure bootloader, AES-128/256, OpenSSL, WolfSSL, MbedTLS, FOTA, COTA, DFOTA</td></tr>
+    <tr><td>Sensors and displays</td><td>Reservoir and ground water level, ultrasonic, RFID, MEMS, IR; TFT, GLCD, segment and matrix displays</td></tr>
+    <tr><td>Design and development</td><td>Altium Designer, STM32CubeIDE, IAR, Keil, ESP-IDF, MPLAB, Git</td></tr>
+  </table>
+  <div class="foot"><span>Santosh Kumar | Technical Capability Profile</span><span>5 of 6</span></div>
+</section>
+
+<section class="page">
+  <h2>Proposed role and professional record</h2>
+  <p class="lead">I can take responsibility for the telemetry unit from requirements to field support, working with the project’s civil, electrical and server teams.</p>
+  <h3>Proposed: work stages and outputs</h3>
+  <table>
+    <tr><th style="width:27%">Stage</th><th>What I would provide</th></tr>
+    <tr><td>1. Requirements and survey</td><td>Sensor and signal list, network check at sample sites, agreed data format</td></tr>
+    <tr><td>2. Design and firmware</td><td>Circuit design inputs, STM32 firmware, secure bootloader and update functions</td></tr>
+    <tr><td>3. Testing</td><td>Test records for sensors, power loss, network loss, update failure and recovery</td></tr>
+    <tr><td>4. Pilot</td><td>Installation at agreed sites, comparison with manual readings, corrections</td></tr>
+    <tr><td>5. Rollout and support</td><td>Installation guide, operator training, staged updates and fault analysis</td></tr>
+  </table>
+  <h3>Employment</h3>
+  <div class="job"><div class="d">April 2025 to present</div><div><b>IoTfy Solutions Pvt Ltd, New Delhi</b><p>Connected appliances and motor control</p>Leads firmware design and validation for single-phase and three-phase BLDC motor drivers. Develops Wi-Fi control and touch displays for smart ventilation, chimneys and geysers on ESP32.</div></div>
+  <div class="job"><div class="d">December 2022 to April 2025</div><div><b>EDS India Pvt Ltd, New Delhi</b><p>Vehicle tracking, pump monitoring and 4G gateways</p>Developed the Jio, TML and Accolade VTS firmware, the Pump Monitoring System, a 4G instrument cluster and a driver monitoring gateway on STM32 with Quectel modems.</div></div>
+  <div class="job"><div class="d">August 2021 to November 2022</div><div><b>Su-Vastika System Pvt Ltd, Gurugram</b><p>Power electronics and remote monitoring</p>Developed STM8, STM32 and dsPIC drivers and inverter software. Designed the ESP32 architecture for remote UPS monitoring and control, able to support over 1,000 devices.</div></div>
+  <h3>Education</h3>
+  <p><b>B.Tech, Electrical &amp; Electronics Engineering</b>, 2017 to 2021<br>SR Group of Institutions &amp; Management Technology, BKT, Lucknow</p>
+  <h3>Contact</h3>
+  <p>Santosh Kumar<br>Sector 141, Noida, Uttar Pradesh 201304<br><a href="tel:+916306753746">+91 63067 53746</a> | <a href="mailto:tecsantoshkumar63@gmail.com">tecsantoshkumar63@gmail.com</a><br><a href="https://www.linkedin.com/in/tecsantoshkumar">linkedin.com/in/tecsantoshkumar</a> | <a href="https://github.com/tecsantoshkumar">github.com/tecsantoshkumar</a></p>
+  <div class="foot"><span>Santosh Kumar | Technical Capability Profile</span><span>6 of 6</span></div>
+</section>
+</body>
+</html>

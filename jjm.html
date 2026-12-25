@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JJM Water Supply Telemetry | Santosh Kumar</title>
+
+  <!-- Meta tags for SEO & Social Media -->
+  <meta name="description"
+    content="Pump monitoring experience and a proposed telemetry design for Jal Jeevan Mission water schemes.">
+  <meta name="keywords"
+    content="Santosh Kumar, JJM, Jal Jeevan Mission, water telemetry, VTS, AIS-140, STM32, Quectel, Secure Bootloader, FOTA, COTA, DFOTA, embedded Linux, face detection">
+  <meta name="author" content="Tec Santosh Kumar">
+  <meta name="theme-color" content="#0c3b4d">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="JJM Water Supply Telemetry | Santosh Kumar">
+  <meta property="og:description"
+    content="Pump monitoring experience and a proposed telemetry design for Jal Jeevan Mission water schemes.">
+  <meta property="og:image" content="proposal/portrait.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light"; } catch (e) {}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar Header -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="nav-brand">
+        <img src="proposal/portrait.png" alt="Tec Santosh Kumar" class="brand-avatar">
+        <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="jjm.html" class="nav-link active" aria-current="page">JJM Water</a>
+        <a href="vts.html" class="nav-link">VTS</a>
+        <a href="security.html" class="nav-link">Security</a>
+        <a href="face-detection.html" class="nav-link">Face Detection</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page">
+    <section id="jjm">
+      <div class="container">
+        <div class="section-tag">Water supply</div>
+        <h1 class="section-title">JJM water supply telemetry</h1>
+        <p class="section-subtitle">JJM aims to give every rural household a working tap with at least 55 litres per person per day, of prescribed quality, on a regular basis. Telemetry shows whether each scheme is achieving that.</p>
+        <div class="doc">
+<h3><span class="st delivered">Delivered</span> Pump Monitoring System</h3>
+  <p>Built at EDS India Pvt Ltd on an STM32 controller and Quectel 4G modem. The unit reads field equipment over Modbus RS-485, stores records in flash and reports over MQTT and HTTP. BLE provides a local connection at the site.</p>
+  <h3><span class="st proposed">Proposed</span> Scheme architecture</h3>
+  <div class="scroll"><svg viewBox="0 0 660 218" role="img" aria-label="Sensors feed an STM32 telemetry unit, which sends encrypted data over 4G to a server and dashboard; updates and settings return to the unit">
+    <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" class="hd"/></marker></defs>
+    <g class="box"><rect x="0" y="8" width="150" height="150"/><rect x="455" y="8" width="205" height="150"/></g>
+    <rect x="200" y="8" width="160" height="150" class="core"/>
+    <text class="t" x="12" y="30">Field sensors</text>
+    <text x="12" y="54">Flow and pressure</text><text x="12" y="74">Reservoir level</text><text x="12" y="94">Ground water level</text><text x="12" y="114">Residual chlorine</text><text x="12" y="134">Pump electrical data</text>
+    <text class="t w" x="212" y="30">Telemetry unit</text>
+    <text class="w" x="212" y="54">STM32 with RTOS</text><text class="w" x="212" y="74">Modbus and analog inputs</text><text class="w" x="212" y="94">Flash store-and-forward</text><text class="w" x="212" y="114">Secure boot</text><text class="w" x="212" y="134">Watchdog, battery backup</text>
+    <text class="t" x="467" y="30">Server and dashboard</text>
+    <text x="467" y="54">Scheme status and trends</text><text x="467" y="74">Alarms and daily reports</text><text x="467" y="94">Tanker positions from VTS</text><text x="467" y="114">Device health</text><text x="467" y="134">Update and settings control</text>
+    <g class="ln" stroke-width="1.8" fill="none"><path d="M152 83H197" marker-end="url(#arrow)"/><path d="M362 83H452" marker-end="url(#arrow)"/><path d="M557 160V190H280V162" marker-end="url(#arrow)"/></g>
+    <text class="m" x="407" y="60" text-anchor="middle">4G LTE</text><text class="m" x="407" y="74" text-anchor="middle">MQTT + TLS</text>
+    <text class="m" x="418" y="207" text-anchor="middle">Signed firmware (FOTA, DFOTA) and settings (COTA)</text>
+  </svg></div>
+  <h3><span class="st proposed">Proposed</span> What each scheme reports</h3>
+  <div class="scroll"><table class="wide">
+    <tr><th style="width:27%">Measurement</th><th style="width:29%">Typical interface</th><th>What it tells the department</th></tr>
+    <tr><td>Flow and total volume</td><td>Modbus RS-485 or pulse</td><td>Quantity supplied, compared with the 55 lpcd norm</td></tr>
+    <tr><td>Line pressure</td><td>4–20 mA</td><td>Whether water reaches the end of the network; possible leaks</td></tr>
+    <tr><td>Reservoir level</td><td>4–20 mA or RS-485</td><td>Storage available, overflow and dry-tank alarms</td></tr>
+    <tr><td>Ground water level</td><td>4–20 mA or RS-485</td><td>Source sustainability and dry-run risk</td></tr>
+    <tr><td>Residual chlorine</td><td>Modbus RS-485</td><td>Whether disinfection is being maintained</td></tr>
+    <tr><td>Pump supply and run hours</td><td>Modbus energy meter</td><td>Supply regularity, power failures and pump faults</td></tr>
+  </table></div>
+  <div class="note"><p><b>When the network fails,</b> the unit keeps time-stamped readings in flash and sends them in order once 4G returns, so a coverage gap does not become a gap in the supply record.</p></div>
+        </div>
+      </div>
+    </section>
+    <nav class="container page-nav" aria-label="More pages">
+      <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Home</a>
+      <a href="vts.html">VTS <i class="fa-solid fa-arrow-right"></i></a>
+    </nav>
+  </main>
+
+  <!-- Executive Multi-Column Interactive Footer -->
+  <footer class="footer">
+    <div class="footer-glow-bar"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Bio -->
+        <div class="footer-col footer-brand-col">
+          <a href="index.html" class="nav-brand" style="margin-bottom: 14px; display: inline-flex;">
+            <img src="proposal/portrait.png" alt="Tec Santosh Kumar" class="brand-avatar">
+            <div class="brand-logo-text">Tec Santosh <span>Kumar</span></div>
+          </a>
+          <p class="footer-bio">Senior Embedded Engineer with 5+ years of experience in water telemetry, vehicle tracking and secure firmware updates.</p>
+
+          <div class="footer-tech-chips">
+            <span class="chip">STM32</span>
+            <span class="chip">AIS-140</span>
+            <span class="chip">FreeRTOS</span>
+            <span class="chip">FDCAN</span>
+            <span class="chip">Altium</span>
+          </div>
+
+          <div class="footer-status-badge">
+            <span class="pulse-dot"></span> Open to JJM and VTS projects
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="experience.html"><i class="fa-solid fa-chevron-right"></i> Experience</a></li>
+            <li><a href="skills.html"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Expertise -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Firmware Expertise</h4>
+          <ul class="footer-links">
+            <li><a href="jjm.html"><i class="fa-solid fa-droplet"></i> JJM Water Telemetry</a></li>
+            <li><a href="vts.html"><i class="fa-solid fa-truck"></i> AIS-140 Vehicle Tracking</a></li>
+            <li><a href="security.html"><i class="fa-solid fa-shield-halved"></i> Secure Bootloader</a></li>
+            <li><a href="security.html"><i class="fa-solid fa-cloud-arrow-down"></i> FOTA, COTA and DFOTA</a></li>
+            <li><a href="face-detection.html"><i class="fa-solid fa-camera"></i> Linux Face Detection</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Direct Contact & Inquiry -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Sector+141,+Noida,+Uttar+Pradesh+201304" target="_blank" rel="noopener">Sector 141, Noida, Uttar Pradesh 201304</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tecsantoshkumar63@gmail.com"
+              target="_blank">tecsantoshkumar63@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+916306753746">+91 6306753746</a>
+          </div>
+
+          <div class="footer-socials">
+            <a href="https://github.com/tecsantoshkumar/" target="_blank" class="social-btn" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/tecsantoshkumar" target="_blank" class="social-btn"
+              aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://codepen.io/tecsantoshkumar" target="_blank" class="social-btn" aria-label="CodePen"><i
+                class="fa-brands fa-codepen"></i></a>
+            <a href="https://www.instagram.com/tecsantoshkumar/" target="_blank" class="social-btn"
+              aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/" target="_blank" class="social-btn" aria-label="Twitter"><i
+                class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <strong>Tec Santosh Kumar</strong>. All Rights Reserved. </p>
+        <a href="#top" class="back-to-top" aria-label="Back to top" title="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating AI Chatbot Launcher Trigger -->
+  <button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Assistant">
+    <i class="fa-solid fa-robot"></i>
+    <span class="chatbot-trigger-badge">AI</span>
+  </button>
+
+  <!-- AI Chatbot Window -->
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-header-profile">
+        <div class="chatbot-header-avatar">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+        <div class="chatbot-header-info">
+          <span class="chatbot-header-name">TecSantoshAI Assistant</span>
+          <span class="chatbot-header-status">
+            <span class="chatbot-status-dot"></span> Online
+          </span>
+        </div>
+      </div>
+      <button class="chatbot-header-close" id="chatbotClose" title="Minimize Chatbot">
+        <i class="fa-solid fa-minus"></i>
+      </button>
+    </div>
+
+    <div class="chatbot-body" id="chatbotBody">
+      <div class="chat-msg bot">
+        <div class="chat-msg-avatar">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+        <div class="chat-msg-bubble-container">
+          <div class="chat-msg-bubble">Hello! Ask me about Santosh's work on JJM water telemetry, vehicle tracking, secure updates or Linux face detection.</div>
+          <div class="chat-msg-meta">Just now</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chatbot-options" id="chatbotOptions">
+      <button class="chatbot-option-btn" data-question="Tell me about JJM water telemetry">JJM Water</button>
+      <button class="chatbot-option-btn" data-question="Tell me about VTS">Vehicle Tracking</button>
+      <button class="chatbot-option-btn" data-question="How are secure FOTA, COTA and DFOTA done?">Secure Updates</button>
+      <button class="chatbot-option-btn" data-question="Tell me about Linux face detection">Face Detection</button>
+      <button class="chatbot-option-btn" data-question="How can I contact Santosh?">Contact Info</button>
+    </div>
+
+    <div class="chatbot-footer">
+      <input type="text" class="chatbot-input" id="chatbotInput"
+        placeholder="Ask about JJM, VTS, FOTA..." autocomplete="off">
+      <button class="chatbot-send-btn" id="chatbotSend" title="Send Message">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
